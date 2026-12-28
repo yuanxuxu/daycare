@@ -1,130 +1,68 @@
-# Top 10 Daycare Centers in Richmond BC, Canada
+# Greater Vancouver Daycare & $10 a Day Finder
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://yuanxuxu.github.io/daycare/)
-[![Language](https://img.shields.io/badge/language-EN%20%7C%20中文-blue)](https://yuanxuxu.github.io/daycare/)
+[![Language](https://img.shields.io/badge/language-EN%20%7C%20中文-blue)](#)
+[![Hosted on Google Cloud Run](https://img.shields.io/badge/Google%20Cloud-Cloud%20Run-4285F4)](#deploy-to-google-cloud-run)
 
-**🌐 [View Live Demo →](https://yuanxuxu.github.io/daycare/)**
-
-A comprehensive ranking and analysis tool for daycare centers in Richmond BC, Canada.
-
+Interactive bilingual (**English / 中文**) web application covering **all licensed child care facilities** and **official $10 a Day ChildCareBC centres** across **Greater Vancouver (Metro Vancouver), BC**, automatically synced daily at **5:00 AM Pacific Time**.
 
 ## Features
 
-- **Complete ranking** of 10 daycare centers with detailed analysis
-- **Pros and cons** for each daycare based on parent reviews
-- **Interactive Web UI** with filtering, comparison, and detail views
-- **CLI tools** for terminal-based exploration
-- **Export to JSON** for data processing
+- **All Greater Vancouver Municipalities** (3,100+ licensed centres across Vancouver, Surrey, Burnaby, Richmond, North/West Vancouver, Coquitlam, Port Coquitlam, Port Moody, New Westminster, Delta, Langley, Maple Ridge, Pitt Meadows, White Rock, Anmore, Belcarra, Bowen Island, Lions Bay)
+- **Official BC $10 a Day ChildCareBC Centres** (191+ Metro Vancouver sites with space counts by age group and `$200/mo` cap)
+- **Rich Multi-Criteria Filtering**:
+  - **City / Municipality** & live instant search (name, address, postal code)
+  - **Max Monthly Price** (`$200/mo $10/Day`, under `$500` / `$700` / `$900` / `$1,200`)
+  - **Age Groups** (`Under 36 Months`, `30 Months – 5 Years`, `Licensed Preschool`, `Kindergarten`, `School Age Gr 1–12`)
+  - **$10 a Day Only**, **Open for Registration (BC Vacancies)**, **CCFRI Approved**, and **Curated Parent-Reviewed Picks**
+  - **Rating (Max 10.0)** slider — parent review ratings (`5.0★ → 10.0/10`) for curated Richmond centres + transparent 0–10 BC Official Quality Score for all licensed centres
+- **Grid, List & Interactive Map Views** (Leaflet + MarkerCluster, color-coded for `$10 a Day` and Open Spots)
+- **Side-by-Side Comparison** (up to 3 daycares) & detailed modal with Health Authority inspection links
+- **Daily 5:00 AM PST Automated Sync**:
+  - Pulls live from [BC Data Catalogue — Child Care Map Data](https://catalogue.data.gov.bc.ca/dataset/child-care-map-data) and [Province of BC — $10 a Day Centres List](https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs/10-a-day-childcarebc-centres/10-a-day-centres-list)
+  - Built-in daily 5:00 AM `America/Vancouver` auto-refresh inside `cloud_server.py` (works on no-billing **Starter Tier** with zero extra services!)
+  - Protected `POST /api/sync` endpoint for **Google Cloud Scheduler** or **GitHub Actions** (`.github/workflows/daily-sync.yml`) + optional **Google Cloud Storage** (`GCS_BUCKET`) persistence
 
-## Quick Start
-
-### Web UI (Recommended)
-
-```bash
-# From the project root
-python -m daycare_rankings.server
-# Open http://localhost:8080 in your browser
-```
-
-### Command Line
-
-```bash
-# View full ranking report
-python -m daycare_rankings.cli report
-
-# List all daycares
-python -m daycare_rankings.cli list
-
-# Show details for a specific daycare
-python -m daycare_rankings.cli show 1
-
-# Export to JSON
-python -m daycare_rankings.cli export
-
-# Filter by criteria
-python -m daycare_rankings.cli filter --age infant
-python -m daycare_rankings.cli filter --curriculum Montessori
-```
-
-## Installation
+## Quick Start (Local)
 
 ```bash
-# Clone the repository
-cd daycare
+# Zero-dependency server (same entrypoint used by Procfile / Starter Tier)
+python3 -m daycare_rankings.cloud_server
+# Open http://localhost:8080
 
-# Install in development mode (optional)
-pip install -e ".[dev]"
+# Or FastAPI + Uvicorn server
+pip install -r requirements.txt
+python3 -m daycare_rankings.webapp
+
+# Manually run a live sync from official BC Government sources
+python3 -m daycare_rankings.sync
 ```
 
-## Project Structure
+## Deploy to Google Cloud Run
 
-```
-daycare/
-├── daycare_rankings/           # Main Python package
-│   ├── __init__.py             # Package exports
-│   ├── models.py               # Data models with type hints
-│   ├── data.py                 # Daycare data repository
-│   ├── report.py               # Report generation
-│   ├── cli.py                  # Command-line interface
-│   ├── server.py               # Web server
-│   └── config.py               # Configuration management
-├── web/                        # Web UI files
-│   ├── index.html              # Main HTML page
-│   ├── styles.css              # Styling
-│   ├── app.js                  # Application logic
-│   └── js/                     # Modular JavaScript
-│       ├── config.js           # Configuration constants
-│       └── data.js             # Daycare data module
-├── tests/                      # Test suite
-│   ├── test_models.py          # Model tests
-│   └── test_data.py            # Data access tests
-├── pyproject.toml              # Python project configuration
-└── README.md                   # This file
+### Option 1: Antigravity Apps Free Starter Tier (No Billing Required)
+Open a **Remote Agent** session at [antigravity.google.com](https://antigravity.google.com) connected to `https://github.com/yuanxuxu/daycare` and deploy directly using the zero-dependency `Procfile` (`web: python3 -m daycare_rankings.cloud_server`) on `python313` / `python314` with `--no-build --run-upload`, then map your `*.cloud.run` subdomain (e.g. `vancouver-daycare.cloud.run` or `metrovan-daycare.cloud.run`).
+
+### Option 2: Standard Google Cloud Run + Cloud Storage + Cloud Scheduler
+```bash
+# 1. Deploy container from Dockerfile
+gcloud run deploy vancouver-daycare \
+  --source . \
+  --region us-west1 \
+  --allow-unauthenticated \
+  --set-env-vars GCS_BUCKET=<YOUR_BUCKET>,SYNC_TOKEN=<SECRET>
+
+# 2. Schedule daily 5:00 AM PST/PDT sync via Cloud Scheduler
+gcloud scheduler jobs create http daycare-daily-sync \
+  --location us-west1 \
+  --schedule "0 5 * * *" \
+  --time-zone "America/Vancouver" \
+  --uri "https://<YOUR_CLOUD_RUN_URL>/api/sync" \
+  --http-method POST \
+  --headers "X-Sync-Token=<SECRET>"
 ```
 
 ## Running Tests
 
 ```bash
-# Run all tests
-PYTHONPATH=. python -m pytest tests/ -v
-
-# Expected output: 21 passed
+PYTHONPATH=. python3 -m pytest tests/ -v
 ```
-
-## Rankings Summary
-
-| Rank | Daycare | Rating | Best For |
-|------|---------|--------|----------|
-| 1 | With Our Own Two Hands | 5.0⭐ | Overall, Reggio-Emilia |
-| 2 | Kids R Us Childcare | 4.8⭐ | Infants, proven track record |
-| 3 | Ironwood Montessori | 4.7⭐ | Montessori education |
-| 4 | PAFN/SOAR Inclusive | 4.9⭐ | Special needs, autism |
-| 5 | Kids & Company | 4.5⭐ | Corporate quality, meals |
-| 6 | Genius Education Academy | 4.6⭐ | STEM, academic prep |
-| 7 | YMCA Seasong | 4.4⭐ | YMCA backing, new facility |
-| 8 | Crystal Star | 4.7⭐ | Home-based, intimate |
-| 9 | Ackroyd Children's | 4.5⭐ | Value, comprehensive |
-| 10 | Creative Daycare | 4.5⭐ | Budget-friendly |
-
-## BC Childcare Subsidies
-
-- **CCFRI**: Up to $900/month reduction (ages 0-3)
-- **ACCB**: Up to $1,250/month for eligible families
-- **$10 a Day**: Reduces costs to ~$200/month
-
-## Resources
-
-- [City of Richmond Child Care](https://www.richmond.ca/parks-recreation/child-care.htm)
-- Richmond Child Care Referral: 604-279-7020
-
-## Data Sources
-
-- Google Reviews
-- TrustAnalytica
-- Reddit (r/richmondbc, r/vancouver)
-- Official daycare websites
-- BC Government databases
-
----
-
-*Last updated: January 2025*

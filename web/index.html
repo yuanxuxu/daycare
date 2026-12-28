@@ -4,122 +4,230 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Top 10 Daycares in Richmond BC | 2025 Rankings</title>
+    <title>Greater Vancouver Daycare Explorer | BC $10 a Day &amp; Licensed Centres</title>
     <meta name="description"
-        content="Comprehensive ranking of the top 10 daycare centers in Richmond BC, Canada. Compare ratings, costs, curriculum types, and find the perfect childcare for your family.">
+        content="Explore all licensed daycares and official $10 a Day ChildCareBC centres across Greater Vancouver. Filter by price, age group, $10/day, open registration, and rating out of 10. Updated daily from BC Data Catalogue.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <!-- Leaflet + MarkerCluster for free interactive map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+        crossorigin="" />
+    <link rel="stylesheet" href="/styles.css">
 </head>
 
 <body>
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-bg"></div>
-        <!-- Language Switcher -->
         <div class="lang-switcher">
             <button class="lang-btn active" data-lang="en" onclick="switchLanguage('en')">EN</button>
             <button class="lang-btn" data-lang="zh" onclick="switchLanguage('zh')">中文</button>
         </div>
+
         <div class="hero-content">
-            <h1><span data-i18n="heroTitle">Top 10 Daycares in</span><br><span class="gradient-text"
-                    data-i18n="heroTitleHighlight">Richmond BC</span></h1>
-            <p class="hero-subtitle" data-i18n="heroSubtitle">Comprehensive ranking based on parent reviews, curriculum
-                quality, and expert analysis</p>
-            <p class="hero-subtitle">Comprehensive ranking based on parent reviews, curriculum quality, and expert
-                analysis</p>
+            <div class="badge" id="syncBadge">
+                <span class="live-dot"></span>
+                <span data-i18n="heroBadge">Official BC Data Catalogue • Daily 5 AM PST Sync</span>
+            </div>
+            <h1>
+                <span data-i18n="heroTitle">Greater Vancouver</span><br>
+                <span class="gradient-text" data-i18n="heroTitleHighlight">Daycare &amp; $10/Day Finder</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+                All licensed child care facilities and official $10 a Day ChildCareBC centres across Metro Vancouver —
+                filterable by price, age, open registration, and 10-point rating.
+            </p>
+
             <div class="hero-stats">
                 <div class="stat">
-                    <span class="stat-number">10</span>
-                    <span class="stat-label">Top-Rated Centers</span>
+                    <span class="stat-number" id="statTotal">—</span>
+                    <span class="stat-label" data-i18n="statCenters">Licensed Centres</span>
                 </div>
                 <div class="stat">
-                    <span class="stat-number">150+</span>
-                    <span class="stat-label">Parent Reviews</span>
+                    <span class="stat-number gold-text" id="statTenADay">—</span>
+                    <span class="stat-label" data-i18n="statTenADay">$10 a Day Sites</span>
                 </div>
                 <div class="stat">
-                    <span class="stat-number">6</span>
-                    <span class="stat-label">Curriculum Types</span>
+                    <span class="stat-number emerald-text" id="statOpen">—</span>
+                    <span class="stat-label" data-i18n="statOpen">Open for Registration</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="statCities">—</span>
+                    <span class="stat-label" data-i18n="statCities">Municipalities</span>
                 </div>
             </div>
-            <a href="#rankings" class="cta-button">
-                <span>View Rankings</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 5v14M19 12l-7 7-7-7" />
-                </svg>
-            </a>
+
+            <div class="hero-actions">
+                <a href="#explorer" class="cta-button">
+                    <span data-i18n="exploreNow">Explore Daycares</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 5v14M19 12l-7 7-7-7" />
+                    </svg>
+                </a>
+                <button class="cta-secondary" onclick="quickFilterTenADay()">
+                    <span data-i18n="browseTenADay">✨ Browse $10 a Day Centres</span>
+                </button>
+            </div>
+            <p class="sync-timestamp" id="lastSyncedText"></p>
         </div>
     </header>
 
     <!-- Filter Section -->
-    <section class="filters-section">
+    <section id="explorer" class="filters-section">
         <div class="container">
             <div class="filters-header">
-                <h2>Find Your Perfect Daycare</h2>
-                <p>Filter by age group, curriculum type, or budget</p>
+                <h2 data-i18n="filterTitle">Find Your Perfect Greater Vancouver Daycare</h2>
+                <p data-i18n="filterSubtitle">Filter by city, price, age group, $10/day status, open registration, and rating (out of 10)</p>
             </div>
+
+            <!-- Search Bar -->
+            <div class="search-row">
+                <div class="search-input-wrap">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Search by daycare name, address, city, or postal code..."
+                        autocomplete="off" />
+                    <button id="clearSearchBtn" class="clear-search" onclick="clearSearch()" style="display:none">&times;</button>
+                </div>
+            </div>
+
+            <!-- Quick Toggle Pills -->
+            <div class="toggle-pills">
+                <button class="pill-btn" id="pillTenADay" onclick="togglePill('tenADay')">
+                    ✨ <span data-i18n="pillTenADay">$10 a Day Only</span>
+                </button>
+                <button class="pill-btn" id="pillOpen" onclick="togglePill('openOnly')">
+                    🟢 <span data-i18n="pillOpen">Open for Registration</span>
+                </button>
+                <button class="pill-btn" id="pillCcfri" onclick="togglePill('ccfriOnly')">
+                    💰 <span data-i18n="pillCcfri">CCFRI Fee Reduction</span>
+                </button>
+                <button class="pill-btn" id="pillCurated" onclick="togglePill('curatedOnly')">
+                    🏆 <span data-i18n="pillCurated">Parent-Reviewed Picks</span>
+                </button>
+            </div>
+
+            <!-- Dropdown & Range Filters -->
             <div class="filters-grid">
                 <div class="filter-group">
-                    <label>Age Group</label>
+                    <label for="cityFilter" data-i18n="cityLabel">City / Municipality</label>
+                    <select id="cityFilter">
+                        <option value="all">All Greater Vancouver</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="ageFilter" data-i18n="ageGroup">Age Group</label>
                     <select id="ageFilter">
                         <option value="all">All Ages</option>
-                        <option value="infant">Infant (0-18 months)</option>
-                        <option value="toddler">Toddler (18-36 months)</option>
-                        <option value="preschool">Preschool (3-5 years)</option>
+                        <option value="under_36">Under 36 Months (Infant/Toddler)</option>
+                        <option value="30mos_5yrs">30 Months – 5 Years</option>
+                        <option value="preschool">Licensed Preschool</option>
+                        <option value="kindergarten">Kindergarten (OOS)</option>
+                        <option value="school_age">School Age (Gr 1–12)</option>
                     </select>
                 </div>
+
                 <div class="filter-group">
-                    <label>Curriculum</label>
-                    <select id="curriculumFilter">
-                        <option value="all">All Types</option>
-                        <option value="Montessori">Montessori</option>
-                        <option value="Reggio Emilia">Reggio Emilia</option>
-                        <option value="Play-Based">Play-Based</option>
-                        <option value="STEM-Focused">STEM-Focused</option>
-                        <option value="Inclusive/Special Needs">Inclusive/Special Needs</option>
+                    <label for="priceFilter" data-i18n="priceLabel">Max Monthly Price</label>
+                    <select id="priceFilter">
+                        <option value="all">All Prices</option>
+                        <option value="200">Up to $200/mo ($10/Day)</option>
+                        <option value="500">Under $500/mo</option>
+                        <option value="700">Under $700/mo</option>
+                        <option value="900">Under $900/mo</option>
+                        <option value="1200">Under $1,200/mo</option>
                     </select>
                 </div>
+
+                <div class="filter-group rating-slider-group">
+                    <label for="ratingFilter">
+                        <span data-i18n="ratingLabel">Min Rating (Max 10)</span>:
+                        <strong id="ratingValueLabel">Any</strong>
+                    </label>
+                    <input type="range" id="ratingFilter" min="0" max="10" step="0.5" value="0" />
+                    <div class="range-ticks">
+                        <span>0</span><span>5</span><span>7.5</span><span>10</span>
+                    </div>
+                </div>
+
                 <div class="filter-group">
-                    <label>Budget (Monthly)</label>
-                    <select id="budgetFilter">
-                        <option value="all">All Budgets</option>
-                        <option value="low">Under $800</option>
-                        <option value="mid">$800 - $1,000</option>
-                        <option value="high">$1,000+</option>
+                    <label for="sortFilter" data-i18n="sortLabel">Sort By</label>
+                    <select id="sortFilter">
+                        <option value="rating_desc">Highest Rating (/10)</option>
+                        <option value="price_asc">Lowest Price</option>
+                        <option value="ten_a_day">✨ $10 a Day First</option>
+                        <option value="open_first">🟢 Open for Registration First</option>
+                        <option value="name_asc">Name (A–Z)</option>
                     </select>
                 </div>
-                <button class="reset-filters" onclick="resetFilters()">Reset Filters</button>
+
+                <button class="reset-filters" onclick="resetFilters()" data-i18n="resetFilters">Reset Filters</button>
             </div>
         </div>
     </section>
 
-    <!-- Rankings Section -->
-    <section id="rankings" class="rankings-section">
+    <!-- Results Section -->
+    <section id="results" class="rankings-section">
         <div class="container">
             <div class="section-header">
-                <h2>2025 Rankings</h2>
+                <div>
+                    <h2 id="resultsHeading">Greater Vancouver Daycares</h2>
+                    <p class="results-meta" id="resultsMeta">Loading official BC Data Catalogue...</p>
+                </div>
                 <div class="view-toggle">
-                    <button class="view-btn active" data-view="grid" onclick="setView('grid')">
+                    <button class="view-btn active" data-view="grid" onclick="setView('grid')" title="Grid View">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                             <rect x="3" y="3" width="7" height="7" rx="1" />
                             <rect x="14" y="3" width="7" height="7" rx="1" />
                             <rect x="3" y="14" width="7" height="7" rx="1" />
                             <rect x="14" y="14" width="7" height="7" rx="1" />
                         </svg>
+                        <span data-i18n="viewGrid">Grid</span>
                     </button>
-                    <button class="view-btn" data-view="list" onclick="setView('list')">
+                    <button class="view-btn" data-view="list" onclick="setView('list')" title="List View">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                             <rect x="3" y="4" width="18" height="4" rx="1" />
                             <rect x="3" y="10" width="18" height="4" rx="1" />
                             <rect x="3" y="16" width="18" height="4" rx="1" />
                         </svg>
+                        <span data-i18n="viewList">List</span>
+                    </button>
+                    <button class="view-btn" data-view="map" onclick="setView('map')" title="Map View">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" />
+                            <line x1="8" y1="2" x2="8" y2="18" />
+                            <line x1="16" y1="6" x2="16" y2="22" />
+                        </svg>
+                        <span data-i18n="viewMap">Map</span>
                     </button>
                 </div>
             </div>
+
+            <!-- Interactive Map Container -->
+            <div id="mapContainer" class="map-container" style="display: none;">
+                <div class="map-legend">
+                    <span><i class="legend-dot gold"></i> $10 a Day</span>
+                    <span><i class="legend-dot emerald"></i> Open for Registration</span>
+                    <span><i class="legend-dot indigo"></i> Licensed Centre</span>
+                </div>
+                <div id="leafletMap"></div>
+            </div>
+
+            <!-- Cards Grid / List -->
             <div id="daycareGrid" class="daycare-grid">
-                <!-- Daycare cards will be inserted here by JavaScript -->
+                <div class="loading-state">Loading Greater Vancouver daycares...</div>
+            </div>
+
+            <!-- Pagination -->
+            <div id="paginationBar" class="pagination-bar" style="display: none;">
+                <button id="loadMoreBtn" class="cta-secondary" onclick="loadMore()">Load More</button>
             </div>
         </div>
     </section>
@@ -128,75 +236,42 @@
     <section id="compare" class="compare-section">
         <div class="container">
             <div class="section-header">
-                <h2>Compare Daycares</h2>
-                <p>Select up to 3 daycares to compare side-by-side</p>
+                <div>
+                    <h2 data-i18n="compareTitle">Compare Daycares</h2>
+                    <p class="results-meta" data-i18n="compareSubtitle">Select up to 3 daycares to compare side-by-side</p>
+                </div>
             </div>
             <div class="compare-selection">
                 <div id="selectedComparison" class="selected-items">
-                    <p class="empty-state">Click "Compare" on any daycare card to add it here</p>
+                    <p class="empty-state" data-i18n="compareEmpty">Click "Compare" on any daycare card to add it here</p>
                 </div>
                 <button id="compareBtn" class="compare-btn" onclick="showComparison()" disabled>
-                    Compare Selected (<span id="compareCount">0</span>/3)
+                    <span data-i18n="compareSelected">Compare Selected</span> (<span id="compareCount">0</span>/3)
                 </button>
             </div>
-            <div id="comparisonResult" class="comparison-table-container" style="display: none;">
-                <!-- Comparison table will be inserted here -->
-            </div>
+            <div id="comparisonResult" class="comparison-table-container" style="display: none;"></div>
         </div>
     </section>
 
-    <!-- Quick Recommendations -->
-    <section class="recommendations-section">
-        <div class="container">
-            <h2>Quick Recommendations</h2>
-            <div class="recommendations-grid">
-                <div class="recommendation-card" onclick="filterByRecommendation('infant')">
-                    <div class="rec-icon">👶</div>
-                    <h3>Best for Infants</h3>
-                    <p>Kids R Us, Crystal Star</p>
-                    <span class="rec-tag">Specialized Care</span>
-                </div>
-                <div class="recommendation-card" onclick="filterByRecommendation('montessori')">
-                    <div class="rec-icon">📚</div>
-                    <h3>Best Montessori</h3>
-                    <p>Ironwood Montessori Academy</p>
-                    <span class="rec-tag">Self-Directed Learning</span>
-                </div>
-                <div class="recommendation-card" onclick="filterByRecommendation('special')">
-                    <div class="rec-icon">💜</div>
-                    <h3>Best Inclusive</h3>
-                    <p>PAFN/SOAR Preschool</p>
-                    <span class="rec-tag">Autism Support</span>
-                </div>
-                <div class="recommendation-card" onclick="filterByRecommendation('budget')">
-                    <div class="rec-icon">💰</div>
-                    <h3>Best Value</h3>
-                    <p>Creative Daycare</p>
-                    <span class="rec-tag">Under $750/mo</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Subsidy Info -->
+    <!-- Subsidy & Methodology Info -->
     <section class="subsidy-section">
         <div class="container">
             <div class="subsidy-card">
                 <div class="subsidy-content">
-                    <h2>💡 BC Childcare Subsidies</h2>
-                    <p>Richmond has some of Canada's highest childcare costs, but these programs can help:</p>
+                    <h2 data-i18n="subsidyTitle">💡 BC Childcare Programs &amp; Transparent Scoring</h2>
+                    <p data-i18n="subsidySubtitle">Data is synced daily at 5:00 AM PST from the official BC Data Catalogue and Province of BC $10 a Day ChildCareBC directory:</p>
                     <div class="subsidy-grid">
                         <div class="subsidy-item">
-                            <h4>CCFRI</h4>
-                            <p>Up to $900/month reduction for ages 0-3</p>
+                            <h4>✨ $10 a Day ChildCareBC</h4>
+                            <p data-i18n="tenDollar">Official $10 a Day sites cap full-time parent fees at $200/month per child.</p>
                         </div>
                         <div class="subsidy-item">
-                            <h4>ACCB</h4>
-                            <p>Up to $1,250/month for eligible families</p>
+                            <h4>💰 CCFRI Reduction</h4>
+                            <p data-i18n="ccfri">Automatically lowers monthly fees up to $900/mo (under 36 mos) &amp; $545/mo (3–5 yrs). Non-$10/day prices shown are clearly labeled CCFRI-adjusted estimates.</p>
                         </div>
                         <div class="subsidy-item">
-                            <h4>$10 a Day</h4>
-                            <p>Reduce costs to ~$200/month</p>
+                            <h4>⭐ Rating Scale (Max 10)</h4>
+                            <p data-i18n="ratingMethod">Curated centres display parent review ratings scaled to /10. All other centres show a transparent 0–10 BC Official Quality Score (ECE, ELF, affordability, meals, vacancies).</p>
                         </div>
                     </div>
                 </div>
@@ -209,22 +284,21 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-info">
-                    <h3>Richmond BC Daycare Rankings</h3>
-                    <p>Data compiled from Google Reviews, TrustAnalytica, Reddit, and official sources.</p>
-                    <p class="disclaimer">Last updated: January 2025. Please verify information directly with each
-                        daycare.</p>
+                    <h3 data-i18n="footerTitle">Greater Vancouver Daycare Explorer</h3>
+                    <p data-i18n="footerDesc">Official BC Data Catalogue (Child Care Map Data) + Province of BC $10 a Day ChildCareBC Centres + curated parent reviews.</p>
+                    <p class="disclaimer" data-i18n="footerDisclaimer">Synced daily via Google Cloud Scheduler. Please confirm openings and exact fees directly with each facility.</p>
                 </div>
                 <div class="footer-resources">
-                    <h4>Resources</h4>
+                    <h4 data-i18n="resources">Official BC Sources</h4>
                     <ul>
-                        <li><a href="https://www.richmond.ca/parks-recreation/child-care.htm" target="_blank">City of
-                                Richmond Child Care</a></li>
-                        <li><a href="tel:604-279-7020">Richmond Child Care Referral: 604-279-7020</a></li>
+                        <li><a href="https://catalogue.data.gov.bc.ca/dataset/child-care-map-data" target="_blank" rel="noopener">BC Data Catalogue — Child Care Map Data</a></li>
+                        <li><a href="https://www2.gov.bc.ca/gov/content/family-social-supports/caring-for-young-children/childcarebc-programs/10-a-day-childcarebc-centres/10-a-day-centres-list" target="_blank" rel="noopener">Province of BC — $10 a Day Centres List</a></li>
+                        <li><a href="https://maps.gov.bc.ca/ess/hm/ccf/" target="_blank" rel="noopener">Official BC Child Care Map</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2025 Richmond Daycare Rankings. Built with ❤️ for parents.</p>
+                <p data-i18n="copyright">Hosted on Google Cloud Run • Updated daily at 5:00 AM PST.</p>
             </div>
         </div>
     </footer>
@@ -233,13 +307,13 @@
     <div id="daycareModal" class="modal">
         <div class="modal-content">
             <button class="modal-close" onclick="closeModal()">&times;</button>
-            <div id="modalBody">
-                <!-- Modal content will be inserted here -->
-            </div>
+            <div id="modalBody"></div>
         </div>
     </div>
 
-    <script src="app.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+    <script src="/app.js"></script>
 </body>
 
 </html>

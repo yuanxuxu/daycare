@@ -1,0 +1,23 @@
+name: Daily BC Daycare Sync (5 AM Pacific)
+
+on:
+  schedule:
+    # 5:00 AM PST (13:00 UTC) and 5:00 AM PDT (12:00 UTC)
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-sync:
+    runs-on: ubuntu-latest
+    if: ${{ vars.DAYCARE_APP_URL != '' }}
+    steps:
+      - name: Trigger POST /api/sync on hosted Cloud Run app
+        env:
+          APP_URL: ${{ vars.DAYCARE_APP_URL }}
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+        run: |
+          if [ -n "$SYNC_TOKEN" ]; then
+            curl -fsS -X POST "${APP_URL%/}/api/sync" -H "X-Sync-Token: ${SYNC_TOKEN}"
+          else
+            curl -fsS -X POST "${APP_URL%/}/api/sync"
+          fi
