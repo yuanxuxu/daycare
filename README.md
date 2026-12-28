@@ -24,7 +24,25 @@ Interactive bilingual (**English / 中文**) web application covering **all lice
 
 ## System Architecture
 
-### End-to-End Architecture
+### High-Level Architecture
+
+```mermaid
+flowchart LR
+    SOURCES["Official BC & Open Data<br/>(BC CSV + WFS + $10/Day + OSM)"]
+    SCHED["Daily 5:00 AM PST<br/>Scheduler"]
+    SYNC["Data Sync &<br/>Enrichment Pipeline"]
+    STORE["JSON Cache &<br/>Cloud Storage"]
+    CLOUDRUN["Google Cloud Run<br/>(vancouver-daycare.cloud.run)"]
+    USERS["Parents & Families<br/>(EN / 中文 Web App + Map)"]
+
+    SCHED -- "Triggers daily" --> SYNC
+    SOURCES -- "Pulls 3,400+ centres" --> SYNC
+    SYNC -- "Saves snapshot" --> STORE
+    STORE -- "Fast gzipped API" --> CLOUDRUN
+    CLOUDRUN <--> USERS
+```
+
+### Detailed End-to-End Architecture
 
 ```mermaid
 flowchart TB
