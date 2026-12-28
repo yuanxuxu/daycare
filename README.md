@@ -1,9 +1,24 @@
 # Greater Vancouver Daycare & $10 a Day Finder
 
+[![Live App](https://img.shields.io/badge/live-vancouver--daycare.cloud.run-brightgreen)](https://vancouver-daycare.cloud.run)
 [![Language](https://img.shields.io/badge/language-EN%20%7C%20中文-blue)](#)
-[![Hosted on Google Cloud Run](https://img.shields.io/badge/Google%20Cloud-Cloud%20Run-4285F4)](#deploy-to-google-cloud-run)
+[![Hosted on Google Cloud Run](https://img.shields.io/badge/Google%20Cloud-Cloud%20Run-4285F4)](#hosting)
+
+**🌐 Live Web App:** [https://vancouver-daycare.cloud.run](https://vancouver-daycare.cloud.run) *(hosted on Google Cloud Run)*
 
 Interactive bilingual (**English / 中文**) web application covering **all licensed child care facilities** and **official $10 a Day ChildCareBC centres** across **Greater Vancouver (Metro Vancouver), BC**, automatically synced daily at **5:00 AM Pacific Time**.
+
+## Hosting
+
+| Item | Details |
+|------|---------|
+| **Live URL** | [https://vancouver-daycare.cloud.run](https://vancouver-daycare.cloud.run) *(fallback subdomain: `metrovan-daycare.cloud.run`)* |
+| **Hosting Platform** | **Google Cloud Run** (via Google Antigravity Apps / Google Cloud Starter Tier) |
+| **Runtime Entrypoint** | `Procfile` → `python3 -m daycare_rankings.cloud_server` (zero-dependency Python stdlib server; `Dockerfile` + FastAPI also included for standard Cloud Run) |
+| **Health & Freshness Endpoint** | [`/api/health`](https://vancouver-daycare.cloud.run/api/health) |
+| **JSON Data API** | [`/api/daycares`](https://vancouver-daycare.cloud.run/api/daycares) *(gzipped, filterable by `city`, `age`, `ten_a_day`, `open_only`, `max_price`, `min_rating`, `q`)* |
+| **Daily Sync Schedule** | Every day at **5:00 AM `America/Vancouver` (PST/PDT)** (built-in auto-refresh + `POST /api/sync` for Cloud Scheduler / GitHub Actions) |
+| **Legacy Static Demo** | [https://yuanxuxu.github.io/daycare/](https://yuanxuxu.github.io/daycare/) *(original Richmond Top 10 static page)* |
 
 ## Features
 
