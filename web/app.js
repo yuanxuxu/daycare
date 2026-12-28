@@ -43,7 +43,10 @@ const translations = {
         pillTenADay: "$10 a Day Only",
         pillOpen: "Open for Registration",
         pillCcfri: "CCFRI Fee Reduction",
+        pillWebsite: "Has Website",
         pillCurated: "Parent-Reviewed Picks",
+        applyShort: "Apply",
+        officialWebsite: "Official Website",
         cityLabel: "City / Municipality",
         allCities: "All Greater Vancouver",
         ageGroup: "Age Group",
@@ -106,7 +109,10 @@ const translations = {
         pillTenADay: "仅看 $10/天",
         pillOpen: "开放报名/有空位",
         pillCcfri: "CCFRI 政府减免",
+        pillWebsite: "有官方网站",
         pillCurated: "精选家长评价",
+        applyShort: "申请/排队",
+        officialWebsite: "官方网站",
         cityLabel: "城市 / 区域",
         allCities: "全部大温哥华地区",
         ageGroup: "年龄段",
@@ -163,6 +169,7 @@ const pillState = {
     tenADay: false,
     openOnly: false,
     ccfriOnly: false,
+    websiteOnly: false,
     curatedOnly: false,
 };
 
@@ -333,6 +340,7 @@ function togglePill(key) {
         tenADay: "pillTenADay",
         openOnly: "pillOpen",
         ccfriOnly: "pillCcfri",
+        websiteOnly: "pillWebsite",
         curatedOnly: "pillCurated",
     };
     document.getElementById(idMap[key]).classList.toggle("active", pillState[key]);
@@ -362,7 +370,7 @@ function resetFilters() {
     document.getElementById("ratingFilter").value = "0";
     document.getElementById("sortFilter").value = "rating_desc";
     Object.keys(pillState).forEach((k) => (pillState[k] = false));
-    ["pillTenADay", "pillOpen", "pillCcfri", "pillCurated"].forEach((id) => {
+    ["pillTenADay", "pillOpen", "pillCcfri", "pillWebsite", "pillCurated"].forEach((id) => {
         document.getElementById(id).classList.remove("active");
     });
     updateRatingSliderLabel();
@@ -385,11 +393,12 @@ function applyFilters() {
         if (pillState.tenADay && !dc.is_ten_a_day) return false;
         if (pillState.openOnly && !dc.open_for_registration) return false;
         if (pillState.ccfriOnly && !dc.is_ccfri) return false;
+        if (pillState.websiteOnly && !dc.website) return false;
         if (pillState.curatedOnly && !dc.curated) return false;
         if (maxPrice !== null && (dc.monthly_cost_min || 99999) > maxPrice) return false;
         if (minRating > 0 && (dc.rating_10 || 0) < minRating) return false;
         if (q) {
-            const hay = `${dc.name} ${dc.address} ${dc.city} ${dc.postal_code} ${dc.community || ""}`.toLowerCase();
+            const hay = `${dc.name} ${dc.address} ${dc.city} ${dc.postal_code} ${dc.community || ""} ${dc.phone || ""} ${dc.email || ""} ${dc.website || ""} ${dc.operator || ""}`.toLowerCase();
             if (!hay.includes(q)) return false;
         }
         return true;
@@ -492,6 +501,23 @@ function renderCardHtml(dc) {
     if (dc.languages && dc.languages.length) highlights.push(`Languages: ${dc.languages.join(", ")}`);
     if (dc.ten_a_day_spaces) highlights.push(`$10/Day Spaces: ${dc.ten_a_day_spaces}`);
 
+    const contactRows = [];
+    if (dc.phone) {
+        contactRows.push(`<div class="contact-row">📞 <a href="tel:${escapeHtml(dc.phone)}">${escapeHtml(dc.phone)}</a></div>`);
+    }
+    if (dc.email) {
+        contactRows.push(`<div class="contact-row">✉️ <a href="mailto:${escapeHtml(dc.email)}" title="${escapeHtml(dc.email)}">${escapeHtml(dc.email)}</a></div>`);
+    }
+    if (dc.website) {
+        const displayHost = dc.website.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "");
+        contactRows.push(`<div class="contact-row">🌐 <a href="${escapeHtml(dc.website)}" target="_blank" rel="noopener" title="${escapeHtml(dc.website)}">${escapeHtml(displayHost)}</a></div>`);
+    }
+
+    const applyTarget = dc.apply_url && dc.apply_url.startsWith("mailto:") ? "" : ' target="_blank" rel="noopener"';
+    const applyBtnHtml = dc.apply_url
+        ? `<a class="card-btn apply" href="${escapeHtml(dc.apply_url)}"${applyTarget} title="${escapeHtml(dc.apply_label || "Apply")}">📝 ${t("applyShort")}</a>`
+        : "";
+
     return `
         <div class="daycare-card ${dc.is_ten_a_day ? "is-ten-a-day" : ""}">
             <div>
@@ -510,9 +536,11 @@ function renderCardHtml(dc) {
                     ${ageTags}
                 </div>
                 <p class="card-features-line">${escapeHtml(highlights.slice(0, 3).join(" • ") || dc.service_type)}</p>
+                ${contactRows.length ? `<div class="card-contacts">${contactRows.join("")}</div>` : ""}
             </div>
             <div class="card-actions">
                 <button class="card-btn primary" onclick="openModal('${escapeHtml(dc.id)}')">${t("viewDetails")}</button>
+                ${applyBtnHtml}
                 <button class="card-btn secondary ${isSelected ? "active" : ""}" onclick="toggleCompare('${escapeHtml(dc.id)}')">
                     ${isSelected ? t("added") : t("compare")}
                 </button>
@@ -649,7 +677,10 @@ function showComparison() {
         ["Meals", (d) => escapeHtml(d.meals || "—")],
         ["ECE Certified", (d) => (d.ece_certified ? "Yes" : "—")],
         ["Languages", (d) => escapeHtml((d.languages || []).join(", ") || "English")],
-        ["Phone", (d) => escapeHtml(d.phone || "—")],
+        ["Phone", (d) => (d.phone ? `<a href="tel:${escapeHtml(d.phone)}" style="color:#a5b4fc">${escapeHtml(d.phone)}</a>` : "—")],
+        ["Email", (d) => (d.email ? `<a href="mailto:${escapeHtml(d.email)}" style="color:#a5b4fc">${escapeHtml(d.email)}</a>` : "—")],
+        ["Official Website", (d) => (d.website ? `<a href="${escapeHtml(d.website)}" target="_blank" rel="noopener" style="color:#a5b4fc">${escapeHtml(d.website.replace(/^https?:\/\/(www\.)?/i, ""))}</a>` : "—")],
+        ["Application Link", (d) => (d.apply_url ? `<a href="${escapeHtml(d.apply_url)}" ${d.apply_url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener"'} style="color:#6ee7b7;font-weight:600">📝 ${escapeHtml(d.apply_label || "Apply")}</a>` : "—")],
     ];
 
     const tableHtml = `
@@ -735,11 +766,38 @@ function openModal(id) {
             </div>
             <div class="modal-kv">
                 <span>Service Type</span>
-                <strong>${escapeHtml(dc.service_type)}${dc.org_type ? ` • ${escapeHtml(dc.org_type)}` : ""}</strong>
+                <strong>${escapeHtml(dc.service_type)}${dc.operator ? ` • ${escapeHtml(dc.operator)}` : dc.org_type ? ` • ${escapeHtml(dc.org_type)}` : ""}</strong>
             </div>
-            <div class="modal-kv">
-                <span>Phone</span>
-                <strong>${dc.phone ? `<a href="tel:${escapeHtml(dc.phone)}" style="color:#a5b4fc">${escapeHtml(dc.phone)}</a>` : "Not listed"}</strong>
+            ${dc.hours ? `<div class="modal-kv"><span>Operating Hours</span><strong>${escapeHtml(dc.hours)}</strong></div>` : ""}
+        </div>
+
+        <div class="modal-section">
+            <h4>Contact &amp; Application</h4>
+            <div class="modal-grid">
+                <div class="modal-kv">
+                    <span>Phone</span>
+                    <strong>${dc.phone ? `<a href="tel:${escapeHtml(dc.phone)}" style="color:#a5b4fc">${escapeHtml(dc.phone)}</a>` : "Not listed"}</strong>
+                </div>
+                <div class="modal-kv">
+                    <span>Email</span>
+                    <strong>${dc.email ? `<a href="mailto:${escapeHtml(dc.email)}" style="color:#a5b4fc;word-break:break-all">${escapeHtml(dc.email)}</a>` : "Not listed"}</strong>
+                </div>
+                <div class="modal-kv">
+                    <span>Official Website</span>
+                    <strong>${
+                        dc.website
+                            ? `<a href="${escapeHtml(dc.website)}" target="_blank" rel="noopener" style="color:#a5b4fc;word-break:break-all">${escapeHtml(dc.website.replace(/^https?:\/\/(www\.)?/i, ""))}</a>`
+                            : "Not listed"
+                    }</strong>
+                </div>
+                <div class="modal-kv">
+                    <span>Application / Waitlist</span>
+                    <strong>${
+                        dc.apply_url
+                            ? `<a href="${escapeHtml(dc.apply_url)}" ${dc.apply_url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener"'} style="color:#6ee7b7">${escapeHtml(dc.apply_label || "Apply")}</a>`
+                            : "Contact facility"
+                    }</strong>
+                </div>
             </div>
         </div>
 
@@ -788,9 +846,14 @@ function openModal(id) {
         ${curatedSection}
 
         <div class="modal-links">
-            <a class="modal-link-btn" href="${mapsUrl}" target="_blank" rel="noopener">🗺️ Open in Google Maps</a>
-            ${dc.website ? `<a class="modal-link-btn secondary" href="${escapeHtml(dc.website)}" target="_blank" rel="noopener">🌐 Visit Website</a>` : ""}
-            ${dc.inspection_url ? `<a class="modal-link-btn secondary" href="${escapeHtml(dc.inspection_url)}" target="_blank" rel="noopener">🛡️ Health Inspection Reports</a>` : ""}
+            ${
+                dc.apply_url
+                    ? `<a class="modal-link-btn apply-cta" href="${escapeHtml(dc.apply_url)}" ${dc.apply_url.startsWith("mailto:") ? "" : 'target="_blank" rel="noopener"'}>📝 ${escapeHtml(dc.apply_label || "Apply / Join Waitlist")}</a>`
+                    : ""
+            }
+            ${dc.website ? `<a class="modal-link-btn" href="${escapeHtml(dc.website)}" target="_blank" rel="noopener">🌐 Official Website</a>` : ""}
+            <a class="modal-link-btn secondary" href="${mapsUrl}" target="_blank" rel="noopener">🗺️ Google Maps</a>
+            ${dc.inspection_url ? `<a class="modal-link-btn secondary" href="${escapeHtml(dc.inspection_url)}" target="_blank" rel="noopener">🛡️ Health Inspections</a>` : ""}
         </div>
     `;
 

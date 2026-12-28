@@ -174,3 +174,25 @@ def test_cloud_server_endpoints_and_daily_sync_check():
     assert b"Greater Vancouver" in body
 
 
+def test_contacts_websites_and_application_links_populated():
+    data_path = Path(__file__).parent.parent / "data" / "daycares_gv.json"
+    dataset = json.loads(data_path.read_text(encoding="utf-8"))
+    meta = dataset["meta"]
+    rows = dataset["daycares"]
+
+    assert meta["with_phone_count"] >= 3000
+    assert meta["with_email_count"] >= 3000
+    assert meta["with_website_count"] >= 1000
+    assert meta["with_apply_count"] == len(rows)
+
+    # Verify UBC and VSOCC $10/day centres get verified operator portals
+    ubc_rows = [r for r in rows if "UBC" in r.get("operator", "")]
+    assert len(ubc_rows) >= 15
+    assert all(r["apply_url"].startswith("https://childcare.ubc.ca") for r in ubc_rows)
+    assert all(r["email"] for r in ubc_rows)
+
+    # Verify every record has an application link
+    assert all(r.get("apply_url") and r.get("apply_label") for r in rows)
+
+
+

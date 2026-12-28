@@ -1,0 +1,4768 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T04:44:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  ,
+    "note": "Served by backend: Overpass2"},
+  "elements": [
+
+{
+  "type": "node",
+  "id": 763963273,
+  "lat": 49.2960125,
+  "lon": -122.8176020,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "New Horizon Montessori School",
+    "phone": "+1 604 552 7542",
+    "website": "https://nhmontessori.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 961846862,
+  "lat": 49.2101989,
+  "lon": -122.9163339,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-07-27",
+    "name": "Kidscool Early Learning Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 1025515822,
+  "lat": 49.2196859,
+  "lon": -122.9279880,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "7854",
+    "addr:street": "6th Street",
+    "amenity": "childcare",
+    "name": "Honey Bees Studio Daycare",
+    "phone": "+1-604-527-6760",
+    "website": "https://honeybeesstudiodaycare.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 1429321973,
+  "lat": 49.2622210,
+  "lon": -123.1532600,
+  "tags": {
+    "addr:housenumber": "2675",
+    "addr:street": "Arbutus Street",
+    "amenity": "childcare",
+    "name": "kariba"
+  }
+},
+{
+  "type": "node",
+  "id": 1715724023,
+  "lat": 49.1775099,
+  "lon": -123.1253978,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "4751",
+    "addr:province": "BC",
+    "addr:street": "Garden City Road",
+    "addr:unit": "170",
+    "amenity": "kindergarten",
+    "name": "Happy May Child Care Centre III",
+    "phone": "+1-604-218-6581",
+    "website": "https://www.happymay.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 1720011130,
+  "lat": 49.2052497,
+  "lon": -122.9100910,
+  "tags": {
+    "addr:housenumber": "93",
+    "addr:street": "Sixth Street",
+    "amenity": "kindergarten",
+    "name": "New Westminster Family Place"
+  }
+},
+{
+  "type": "node",
+  "id": 1737992519,
+  "lat": 49.2314099,
+  "lon": -122.9062470,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "8695",
+    "addr:street": "Tenth Avenue",
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 1880359517,
+  "lat": 49.1225979,
+  "lon": -123.1592415,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Renaissance Kids"
+  }
+},
+{
+  "type": "node",
+  "id": 2507950273,
+  "lat": 49.3244634,
+  "lon": -123.0426271,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Margaret Heights Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 2795677817,
+  "lat": 49.1024233,
+  "lon": -122.6529195,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Douglas Recreation Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 2795774292,
+  "lat": 49.1194573,
+  "lon": -122.6714510,
+  "tags": {
+    "addr:housenumber": "19893",
+    "addr:postcode": "V2Y 1G9",
+    "addr:street": "64 Avenue",
+    "amenity": "kindergarten",
+    "name": "Matheson House",
+    "operator": "wind and tide daycare",
+    "wikidata": "Q102425801"
+  }
+},
+{
+  "type": "node",
+  "id": 2933870120,
+  "lat": 49.2576197,
+  "lon": -123.1014506,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3085",
+    "addr:street": "Main Street",
+    "amenity": "kindergarten",
+    "check_date": "2024-12-29",
+    "education": "kindergarten",
+    "name": "Reach for the Stars Montessori",
+    "preschool": "yes",
+    "website": "https://www.montessoristar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4018992397,
+  "lat": 49.2330789,
+  "lon": -123.0155540,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "4021",
+    "addr:postcode": "V5H 1Y9",
+    "addr:street": "Kingsway",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "check_date": "2025-12-17",
+    "email": "kingsway@cefa.ca",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA Early Learning",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+1-604-568-8808",
+    "preschool": "yes",
+    "website": "https://cefa.ca/cefa-find-a-school/burnaby-kingsway/"
+  }
+},
+{
+  "type": "node",
+  "id": 4020783882,
+  "lat": 49.2598555,
+  "lon": -123.1206110,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "710",
+    "addr:postcode": "V5Z",
+    "addr:street": "West 12th Avenue",
+    "amenity": "childcare",
+    "check_date": "2024-09-11",
+    "name": "Kids at Heather",
+    "operator": "YMCA"
+  }
+},
+{
+  "type": "node",
+  "id": 4173605589,
+  "lat": 49.1873422,
+  "lon": -122.7992464,
+  "tags": {
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA early learning",
+    "phone": "+1-604-569-2332",
+    "preschool": "yes",
+    "website": "https://cefa.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 4365868851,
+  "lat": 49.1732098,
+  "lon": -123.0700815,
+  "tags": {
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "email": "crestwood@cefa.ca",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA Crestwood",
+    "operator": "CEFA Early Learning",
+    "phone": "+1-604-273-0118",
+    "preschool": "yes",
+    "website": "https://cefa.ca/find-school/richmond-crestwood/"
+  }
+},
+{
+  "type": "node",
+  "id": 4457462621,
+  "lat": 49.2795457,
+  "lon": -123.0958370,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "377",
+    "addr:postcode": "V6A 1X9",
+    "addr:province": "BC",
+    "addr:street": "Keefer Street",
+    "amenity": "kindergarten",
+    "email": "strathconamontessori@shaw.ca",
+    "name": "Strathcona Montessori",
+    "owner": "Cynthia Bertelli",
+    "phone": "+1-604-569-2169",
+    "preschool": "yes",
+    "website": "https://montessorivancouver.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4510121097,
+  "lat": 49.2603069,
+  "lon": -123.2505133,
+  "tags": {
+    "addr:street": "Agronomy Road",
+    "amenity": "kindergarten",
+    "check_date": "2026-08-09",
+    "name": "Hummingbird Childcare",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4534707981,
+  "lat": 49.2437758,
+  "lon": -122.9996473,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 4591746790,
+  "lat": 49.2813080,
+  "lon": -123.0853317,
+  "tags": {
+    "addr:housenumber": "881",
+    "addr:street": "East Hastings Street",
+    "amenity": "childcare",
+    "check_date": "2024-06-06",
+    "name": "Writer's Exchange",
+    "website": "https://vancouverwe.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4635876612,
+  "lat": 49.1012659,
+  "lon": -122.8007459,
+  "tags": {
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "Cefa Early Learning",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4730140907,
+  "lat": 49.2267725,
+  "lon": -123.0020802,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "4700",
+    "addr:province": "BC",
+    "addr:street": "Kingsway",
+    "addr:unit": "2110",
+    "amenity": "childcare",
+    "branch": "Metrotown",
+    "contact:instagram": "jellybeanpark",
+    "level": "1",
+    "name": "Jellybean Park",
+    "operator": "Jellybean Park Playcare",
+    "phone": "+1-604-431-8850",
+    "website": "https://www.jellybeanpark.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4742507041,
+  "lat": 49.1922051,
+  "lon": -122.9463333,
+  "tags": {
+    "addr:city": "New Westminster",
+    "addr:housenumber": "805",
+    "addr:province": "BC",
+    "addr:street": "Boyd Street",
+    "addr:unit": "F120",
+    "amenity": "childcare",
+    "name": "Tiny Hoppers Early Learning"
+  }
+},
+{
+  "type": "node",
+  "id": 4900710827,
+  "lat": 49.0562654,
+  "lon": -122.4271843,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Small Beginnings Preschool",
+    "phone": "+1-604-856-1017",
+    "preschool": "yes",
+    "website": "http://www.smallbeginningspreschool.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 4925832024,
+  "lat": 49.0875759,
+  "lon": -123.0515760,
+  "tags": {
+    "addr:housenumber": "4669",
+    "addr:province": "V4K3L8",
+    "addr:street": "62 Street",
+    "amenity": "childcare",
+    "name": "Bright Eyes Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 4957714305,
+  "lat": 49.2313038,
+  "lon": -123.0904095,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "5888",
+    "addr:postcode": "V5W 2Z6",
+    "addr:province": "BC",
+    "addr:street": "Fraser Street",
+    "amenity": "kindergarten",
+    "check_date": "2025-02-12",
+    "email": "academonsters@gmail.com",
+    "name": "Little Monsters Academy",
+    "operator": "Little Monsters Academy Inc.",
+    "operator:type": "private",
+    "phone": "+1-778-522-9406",
+    "preschool": "yes",
+    "website": "https://www.littlemonstersacademy.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 4980793525,
+  "lat": 49.2768283,
+  "lon": -122.7928360,
+  "tags": {
+    "addr:city": "Coquitlam",
+    "addr:housenumber": "3025",
+    "addr:street": "Lougheed Highway",
+    "addr:unit": "910",
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 5164425140,
+  "lat": 49.3118118,
+  "lon": -123.0330405,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Dinosaur Daycare",
+    "opening_hours": "Mo-Fr 07:30-17:30"
+  }
+},
+{
+  "type": "node",
+  "id": 5487588724,
+  "lat": 49.1989527,
+  "lon": -122.8076394,
+  "tags": {
+    "addr:housenumber": "14947",
+    "addr:street": "108 Avenue",
+    "amenity": "kindergarten",
+    "name": "Little Koala Montessori Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 5579720640,
+  "lat": 49.2248856,
+  "lon": -122.8913862,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Kids & Company"
+  }
+},
+{
+  "type": "node",
+  "id": 5788364612,
+  "lat": 49.1715846,
+  "lon": -122.5659171,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Headstart Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 6018387918,
+  "lat": 49.2741837,
+  "lon": -123.1265010,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1378",
+    "addr:province": "BC",
+    "addr:street": "Richards Street",
+    "amenity": "childcare",
+    "check_date": "2024-07-23",
+    "name": "Charleston Children's Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6060218219,
+  "lat": 49.2529940,
+  "lon": -123.1158369,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2024-10-29",
+    "name": "Acorn - Eight Oaks daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 6060218220,
+  "lat": 49.2537566,
+  "lon": -123.1157576,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Cambie Montessori Children Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6225920210,
+  "lat": 49.0661792,
+  "lon": -122.8223973,
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Elgin Centre Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 6258054385,
+  "lat": 49.2614154,
+  "lon": -123.1153226,
+  "tags": {
+    "amenity": "kindergarten",
+    "check_date": "2024-10-02",
+    "name": "City Hall Childcare Society I and II"
+  }
+},
+{
+  "type": "node",
+  "id": 6375358708,
+  "lat": 49.2595796,
+  "lon": -123.0431162,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2925",
+    "addr:postcode": "V5M 0C4",
+    "addr:street": "Hebb Avenue",
+    "amenity": "childcare",
+    "name": "YMCA Child Care Renfrew Station"
+  }
+},
+{
+  "type": "node",
+  "id": 6422405106,
+  "lat": 49.2537564,
+  "lon": -123.0682023,
+  "tags": {
+    "addr:housenumber": "3467",
+    "addr:street": "Commercial Street",
+    "amenity": "childcare",
+    "name": "Watermelon Sessions"
+  }
+},
+{
+  "type": "node",
+  "id": 6444475036,
+  "lat": 49.2580740,
+  "lon": -123.0696140,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2946",
+    "addr:province": "BC",
+    "addr:street": "Commercial Drive",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "check_date": "2023-08-17",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA Early Learning",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6453350841,
+  "lat": 49.3381814,
+  "lon": -123.1030343,
+  "tags": {
+    "amenity": "kindergarten",
+    "check_date": "2023-11-17",
+    "name": "Smiling Stars Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 6543790396,
+  "lat": 49.0886489,
+  "lon": -123.0823198,
+  "tags": {
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 6701128536,
+  "lat": 49.2832126,
+  "lon": -122.8260086,
+  "tags": {
+    "amenity": "childcare",
+    "name": "New Port Child Care Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6701128545,
+  "lat": 49.2827087,
+  "lon": -122.8264260,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-07-28",
+    "name": "Newport Child Care"
+  }
+},
+{
+  "type": "node",
+  "id": 6773172854,
+  "lat": 49.1150431,
+  "lon": -122.6793734,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "19615",
+    "addr:postcode": "V2Y 1A5",
+    "addr:street": "Willowbrook Drive",
+    "amenity": "childcare",
+    "check_date": "2023-05-31",
+    "email": "info@jellybeanpark.com",
+    "fax": "+1-604-534-8853",
+    "name": "Jellybean Park",
+    "phone": "+1-604-539-9898",
+    "preschool": "yes",
+    "website": "http://www.jellybeanpark.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6838752886,
+  "lat": 49.2826492,
+  "lon": -123.1308330,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:province": "BC",
+    "addr:street": "Comox Street",
+    "amenity": "childcare",
+    "name": "Mole Hill Child Care"
+  }
+},
+{
+  "type": "node",
+  "id": 6960882436,
+  "lat": 49.2566100,
+  "lon": -122.8011040,
+  "tags": {
+    "addr:city": "Coquitlam",
+    "addr:housenumber": "2601",
+    "addr:postcode": "V3C 4J2",
+    "addr:province": "BC",
+    "addr:street": "Lougheed Highway",
+    "amenity": "childcare",
+    "email": "info@kidscottage.ca",
+    "name": "Kid's Cottage Daycare",
+    "phone": "+1-604-521-8952",
+    "website": "https://kidscottage.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 7029904329,
+  "lat": 49.1609021,
+  "lon": -122.6657421,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "8661",
+    "addr:postcode": "V2Y 0G9",
+    "addr:province": "BC",
+    "addr:street": "201 Street",
+    "addr:unit": "150",
+    "amenity": "childcare",
+    "check_date": "2026-04-07",
+    "name": "Smilestones Junior Kindergarten",
+    "opening_hours": "Mo-Fr 07:00-17:30",
+    "website": "http://www.smilestones.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 7068985464,
+  "lat": 49.1126280,
+  "lon": -122.6553423,
+  "tags": {
+    "addr:housenumber": "20510",
+    "addr:street": "Langley Bypass",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "Cefa",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7075292043,
+  "lat": 49.3161275,
+  "lon": -122.9533530,
+  "tags": {
+    "addr:city": "North Vancouver",
+    "addr:housenumber": "1012",
+    "addr:province": "BC",
+    "addr:street": "Deep Cove Road",
+    "amenity": "childcare",
+    "name": "Bee Haven Childcare",
+    "website": "https://www.beehavenkids.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7075443707,
+  "lat": 49.3266322,
+  "lon": -122.9513147,
+  "tags": {
+    "addr:housenumber": "4317",
+    "addr:street": "Gallant Avenue",
+    "amenity": "childcare",
+    "level": "0",
+    "max_age": "6",
+    "min_age": "2.5",
+    "name": "Mamalina's Montessori School",
+    "phone": "+1-604-924-1253",
+    "website": "http://mamalinasmontessori.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7118137062,
+  "lat": 49.2867854,
+  "lon": -123.0420349,
+  "tags": {
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 7128719370,
+  "lat": 49.1898729,
+  "lon": -123.0807810,
+  "tags": {
+    "addr:housenumber": "3351",
+    "addr:postcode": "V6V 1Z6",
+    "addr:street": "Jacombs Road",
+    "age_group": "1-5",
+    "amenity": "kindergarten",
+    "branch": "Richmond - Jacombs",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "check_date": "2026-12-01",
+    "fee": "yes",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "Cefa Early Learning",
+    "phone": "+1-778-832-1066",
+    "preschool": "yes",
+    "url": "https://cefa.ca",
+    "website": "https://cefa.ca/cefa-find-a-school/richmond-jacombs"
+  }
+},
+{
+  "type": "node",
+  "id": 7329420510,
+  "lat": 49.1347366,
+  "lon": -122.8852070,
+  "tags": {
+    "addr:housenumber": "7233",
+    "addr:street": "122 Street",
+    "amenity": "childcare",
+    "check_date": "2026-04-04",
+    "name": "Little Footprints Academy",
+    "website": "http://littlefootprintsacademy.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7370313445,
+  "lat": 49.2641548,
+  "lon": -122.7468279,
+  "tags": {
+    "addr:city": "Port Coquitlam",
+    "addr:housenumber": "1141",
+    "addr:postcode": "V3B8A2",
+    "addr:province": "BC",
+    "addr:street": "Riverwood Gate",
+    "amenity": "childcare",
+    "name": "BrightStart Children's Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 7418148141,
+  "lat": 49.0398712,
+  "lon": -123.0896132,
+  "tags": {
+    "addr:housenumber": "4890",
+    "addr:street": "Canoe Pass Way",
+    "addr:unit": "202",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "email": "southdelta@cefa.ca",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+1-604-382-4274",
+    "preschool": "yes",
+    "website": "https://cefa.ca/cefa-find-a-school/south-delta/"
+  }
+},
+{
+  "type": "node",
+  "id": 7460306255,
+  "lat": 49.0472060,
+  "lon": -122.7983662,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:country": "CA",
+    "addr:housenumber": "15355",
+    "addr:postcode": "V4A 2H9",
+    "addr:province": "BC",
+    "addr:street": "24 Avenue",
+    "addr:unit": "400",
+    "amenity": "kindergarten",
+    "name": "Rothewood Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 7599281879,
+  "lat": 49.1550796,
+  "lon": -122.8907970,
+  "tags": {
+    "addr:city": "Delta",
+    "addr:housenumber": "8375",
+    "addr:province": "BC",
+    "addr:street": "120 Street-Scott Road",
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 7644834926,
+  "lat": 49.2721219,
+  "lon": -122.9552674,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "1345",
+    "addr:postcode": "V5A2N9",
+    "addr:province": "British Columbia",
+    "addr:street": "Aldrin Place",
+    "amenity": "childcare",
+    "name": "Morning Star Family Child Care",
+    "website": "https://morningstarfamilychildcare.team/photos.html"
+  }
+},
+{
+  "type": "node",
+  "id": 7969115699,
+  "lat": 49.0167476,
+  "lon": -122.7790287,
+  "tags": {
+    "amenity": "kindergarten",
+    "phone": "+1-778-291-3376",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8322305828,
+  "lat": 49.1052675,
+  "lon": -122.6529506,
+  "tags": {
+    "addr:housenumber": "20555",
+    "addr:postcode": "V3A 3Y9",
+    "addr:street": "56 Avenue",
+    "amenity": "childcare",
+    "check_date": "2026-09-10",
+    "contact:facebook": "https://m.facebook.com/beeyourselfchildcare",
+    "name": "Bee Yourself Childcare",
+    "website": "https://m.facebook.com/beeyourselfchildcare"
+  }
+},
+{
+  "type": "node",
+  "id": 8377002933,
+  "lat": 49.2723673,
+  "lon": -123.1225958,
+  "tags": {
+    "addr:housenumber": "188",
+    "addr:street": "Drake Street",
+    "amenity": "childcare",
+    "name": "Dorothy Lam Children’s Centre",
+    "operator": "Vancouver Society of Children’s Centres",
+    "operator:short": "VSOCC",
+    "website": "https://vsocc.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 8377429864,
+  "lat": 49.1972449,
+  "lon": -122.8109060,
+  "tags": {
+    "addr:housenumber": "10706",
+    "addr:street": "148 Street",
+    "amenity": "childcare",
+    "name": "Bonnycastle Daycare",
+    "phone": "+1-604-670-7234",
+    "website": "https://bonnycastledaycare.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8461731957,
+  "lat": 49.2750147,
+  "lon": -122.9708143,
+  "tags": {
+    "addr:housenumber": "1005",
+    "addr:street": "Kensington Avenue",
+    "amenity": "kindergarten",
+    "email": "faithpreschoolbby@gmail.com",
+    "name": "Faith Lutheran Preschool",
+    "phone": "+1-604-299-3915",
+    "preschool": "yes",
+    "website": "https://www.faithlutheranpreschool.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 8519626347,
+  "lat": 49.2266253,
+  "lon": -122.9212807,
+  "tags": {
+    "addr:housenumber": "8255",
+    "addr:street": "13th Avenue",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "info@beehivepreschool.ca",
+    "name": "Beehive Christian Preschool",
+    "operator": "New West Christian Reform Church",
+    "operator:type": "religious",
+    "phone": "+1-604-521-6601",
+    "preschool": "yes",
+    "website": "http://www.beehivepreschool.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 8570248279,
+  "lat": 49.2823497,
+  "lon": -123.0189688,
+  "tags": {
+    "addr:housenumber": "3895",
+    "addr:street": "Albert Street",
+    "amenity": "kindergarten",
+    "email": "auroramontessori18@gmail.com",
+    "name": "Aurora Montessori Children's House",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "phone": "+1-778-723-4585",
+    "preschool": "yes",
+    "website": "https://aurora-montessori.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 8573638593,
+  "lat": 49.2806936,
+  "lon": -122.9902083,
+  "tags": {
+    "addr:housenumber": "380",
+    "addr:street": "Hythe Avenue",
+    "amenity": "kindergarten",
+    "email": "info@yusmontessori.com",
+    "name": "YUS Montessori School Burnaby",
+    "phone": "+1-604-330-9673",
+    "preschool": "yes",
+    "website": "https://www.yusmontessori.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8633320802,
+  "lat": 49.2033807,
+  "lon": -122.9496458,
+  "tags": {
+    "addr:housenumber": "818",
+    "addr:street": "Twentieth Street",
+    "amenity": "childcare",
+    "check_date": "2023-11-04",
+    "name": "Precious Early Years"
+  }
+},
+{
+  "type": "node",
+  "id": 8633854599,
+  "lat": 49.2408356,
+  "lon": -123.1201254,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:province": "BC",
+    "amenity": "kindergarten",
+    "name": "Montessori Chrildren's Community"
+  }
+},
+{
+  "type": "node",
+  "id": 8649304238,
+  "lat": 49.2206053,
+  "lon": -122.9469632,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Angel Wings Daycare Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8656428541,
+  "lat": 49.2695530,
+  "lon": -122.9772986,
+  "tags": {
+    "addr:housenumber": "6040",
+    "addr:street": "Winch Street",
+    "amenity": "kindergarten",
+    "email": "info@parkcrestchildcaresociety.ca",
+    "name": "Parkcrest Children's Centre",
+    "phone": "+1-604-294-6224",
+    "website": "https://www.parkcrestchildcaresociety.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 8674754030,
+  "lat": 49.2793761,
+  "lon": -122.9521500,
+  "tags": {
+    "addr:housenumber": "7231",
+    "addr:street": "Frances Street",
+    "amenity": "childcare",
+    "email": "info@puddlesplashers.com",
+    "name": "Puddle Splashers Childcare Society",
+    "phone": "+1-604-291-2410",
+    "website": "https://puddlesplashers.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8692313354,
+  "lat": 49.2102743,
+  "lon": -123.0078852,
+  "tags": {
+    "addr:housenumber": "4340",
+    "addr:street": "Carson Street",
+    "addr:unit": "7",
+    "amenity": "kindergarten",
+    "name": "Advantage Preschool",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8713158899,
+  "lat": 49.2658051,
+  "lon": -123.2061582,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Wesbrook Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 8740047388,
+  "lat": 49.2195467,
+  "lon": -122.9658098,
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "node",
+  "id": 8747385839,
+  "lat": 49.2645970,
+  "lon": -122.9951632,
+  "tags": {
+    "amenity": "kindergarten",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 8773111991,
+  "lat": 49.2537242,
+  "lon": -123.0231481,
+  "tags": {
+    "addr:housenumber": "3410",
+    "addr:street": "Boundary Road",
+    "amenity": "childcare",
+    "fax": "+1-604-437-3098",
+    "name": "Sir Andrew's Daycare",
+    "phone": "+1-604-437-6942",
+    "website": "http://www.sirandrews.com/contact_boundary.html"
+  }
+},
+{
+  "type": "node",
+  "id": 8816201617,
+  "lat": 49.2318993,
+  "lon": -123.0278373,
+  "tags": {
+    "amenity": "kindergarten",
+    "check_date": "2024-08-21",
+    "education": "kindergarten",
+    "name": "Pebbles & Piaget Early Learning",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8818808937,
+  "lat": 49.2812369,
+  "lon": -123.0160300,
+  "tags": {
+    "addr:housenumber": "4001",
+    "addr:street": "Hastings Street",
+    "amenity": "childcare",
+    "check_date": "2026-03-10",
+    "email": "p.wee4001@gmail.com",
+    "name": "P-Wee Early Learning Centre",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "website": "https://www.p-wee.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8839307316,
+  "lat": 49.2805189,
+  "lon": -122.9640110,
+  "tags": {
+    "addr:housenumber": "6745",
+    "addr:postcode": "V5B 1S6",
+    "addr:street": "Hastings Street",
+    "amenity": "childcare",
+    "email": "hastings@kidtopiaedu.ca",
+    "mobile": "+1-604-565-6555",
+    "name": "Kidtopia Child Care",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "website": "https://kidtopiaedu.ca/hastings/"
+  }
+},
+{
+  "type": "node",
+  "id": 8963789728,
+  "lat": 49.2551087,
+  "lon": -123.0294251,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "3434",
+    "addr:postcode": "V5M 4C1",
+    "addr:street": "Falaise Avenue",
+    "amenity": "kindergarten",
+    "email": "happycornerinfo@gmail.com",
+    "name": "Happy Corner Parent Participation Preschool",
+    "phone": "+1-604-433-7923",
+    "preschool": "yes",
+    "website": "https://www.happycorner.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 8969171426,
+  "lat": 49.2793246,
+  "lon": -122.9614445,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Puddle Splashers Childcare Society"
+  }
+},
+{
+  "type": "node",
+  "id": 8975843439,
+  "lat": 49.2795144,
+  "lon": -122.9609697,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Puddle Splashers Childcare Society"
+  }
+},
+{
+  "type": "node",
+  "id": 9009291072,
+  "lat": 49.1828638,
+  "lon": -122.4692283,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Creative Kids",
+    "operator": "Creative Kids Learning Centres",
+    "phone": "+1 6044810320",
+    "website": "https://www.creativekidslearningcenters.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 9044440517,
+  "lat": 49.2392010,
+  "lon": -123.0195955,
+  "tags": {
+    "addr:housenumber": "5014",
+    "addr:street": "Smith Avenue",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Little Einstein Children's Centre",
+    "phone": "+1-604-437-3211",
+    "survey:date": "2021-08-23"
+  }
+},
+{
+  "type": "node",
+  "id": 9133776621,
+  "lat": 49.1659247,
+  "lon": -122.6692860,
+  "tags": {
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA Early Learning",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9136460617,
+  "lat": 49.2642876,
+  "lon": -122.9145318,
+  "tags": {
+    "addr:unit": "33",
+    "amenity": "childcare",
+    "name": "Forest Grove Childcare Centre",
+    "website": "https://www.forestgrovechildcare.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9161102860,
+  "lat": 49.2747349,
+  "lon": -123.1275540,
+  "tags": {
+    "addr:housenumber": "1362",
+    "addr:street": "Seymour Street",
+    "amenity": "childcare",
+    "level": "0",
+    "max_age": "5",
+    "min_age": "1 year 6 months",
+    "name": "The Mark Children Centre",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "website": "https://vsocc.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 9181815209,
+  "lat": 49.3357855,
+  "lon": -123.0715562,
+  "tags": {
+    "addr:city": "North Vancouver",
+    "addr:housenumber": "2900",
+    "addr:province": "BC",
+    "addr:street": "Lonsdale Avenue",
+    "amenity": "childcare",
+    "check_date": "2026-01-14",
+    "name": "Clever Cub Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 9234701182,
+  "lat": 49.0875512,
+  "lon": -123.0535873,
+  "tags": {
+    "addr:housenumber": "4625",
+    "addr:postcode": "V4K 3L8",
+    "addr:street": "62 Street",
+    "amenity": "childcare",
+    "name": "Holly's Childcare Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9294738191,
+  "lat": 49.0569935,
+  "lon": -122.8007949,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "3010",
+    "addr:street": "152 Street",
+    "amenity": "childcare",
+    "name": "Oxford Kids Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 9294749989,
+  "lat": 49.0607594,
+  "lon": -122.8057012,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "15045",
+    "addr:street": "32 Avenue",
+    "amenity": "childcare",
+    "name": "Tiny Hoppers Early Learning South Surrey"
+  }
+},
+{
+  "type": "node",
+  "id": 9295027826,
+  "lat": 49.0461301,
+  "lon": -122.7919363,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "15531",
+    "addr:street": "24 Avenue",
+    "addr:unit": "6",
+    "amenity": "childcare",
+    "name": "Beyond School"
+  }
+},
+{
+  "type": "node",
+  "id": 9295034015,
+  "lat": 49.0428267,
+  "lon": -122.7909433,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "2255",
+    "addr:street": "King George Boulevard",
+    "addr:unit": "106",
+    "amenity": "childcare",
+    "name": "GoKidz Childcare Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9295077413,
+  "lat": 49.0450485,
+  "lon": -122.7898602,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "2388",
+    "addr:street": "156 Street",
+    "addr:unit": "101-102",
+    "amenity": "childcare",
+    "check_date": "2024-05-13",
+    "name": "Kidzville Learning Centre - South Surrey"
+  }
+},
+{
+  "type": "node",
+  "id": 9295077414,
+  "lat": 49.0452771,
+  "lon": -122.7836946,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "15850",
+    "addr:street": "24 Avenue",
+    "amenity": "childcare",
+    "name": "Creative Kids - Morgan Crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 9310006939,
+  "lat": 49.0369535,
+  "lon": -123.0691551,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Renaissance Kids"
+  }
+},
+{
+  "type": "node",
+  "id": 9335926205,
+  "lat": 49.1307332,
+  "lon": -122.8461408,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Baby Shark Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 9336009921,
+  "lat": 49.1326151,
+  "lon": -122.8461710,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Aim Smart"
+  }
+},
+{
+  "type": "node",
+  "id": 9347098434,
+  "lat": 49.1459670,
+  "lon": -122.6486928,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "20689",
+    "addr:street": "Willoughby Town Centre Drive",
+    "addr:unit": "A230",
+    "amenity": "childcare",
+    "name": "Tiny Hoppers Early Learning Willoughby Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9351620044,
+  "lat": 49.0913761,
+  "lon": -123.0777440,
+  "tags": {
+    "addr:housenumber": "5267",
+    "addr:postcode": "V4K 1W4",
+    "addr:street": "Ladner Trunk Road",
+    "amenity": "kindergarten",
+    "name": "Little Koala Montessori Academy",
+    "opening_hours": "Mo-Fr 08:00-17:30; SH off, PH off",
+    "pedagogy": "montessori",
+    "phone": "+1-778-630-7878",
+    "preschool": "yes",
+    "website": "https://littlekoalamontessori.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9401800333,
+  "lat": 49.2714480,
+  "lon": -122.7758627,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Kiddies Korner Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 9506685860,
+  "lat": 49.2724668,
+  "lon": -123.0562094,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Monkey Tree Montessori Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 9634542974,
+  "lat": 49.1053101,
+  "lon": -122.7996329,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "15295",
+    "addr:postcode": "V3S 0X9",
+    "addr:province": "BC",
+    "addr:street": "Highway 10",
+    "addr:unit": "101",
+    "amenity": "childcare",
+    "name": "Roots and Wings Sullivan Day Care",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "website": "https://www.rootsandwingsbc.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9654959556,
+  "lat": 49.1779906,
+  "lon": -123.1257595,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "8740",
+    "addr:province": "BC",
+    "addr:street": "Alexandra Road",
+    "amenity": "childcare",
+    "name": "Harvest Montessori Preschool & Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 9654959562,
+  "lat": 49.1790234,
+  "lon": -123.1255616,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "4653",
+    "addr:province": "BC",
+    "addr:street": "Garden City Road",
+    "amenity": "childcare",
+    "name": "Nido de Montessori"
+  }
+},
+{
+  "type": "node",
+  "id": 9671133114,
+  "lat": 49.2823186,
+  "lon": -122.9799692,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Capitol Hill Child Care Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 9702684420,
+  "lat": 49.0867909,
+  "lon": -122.5748370,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:postcode": "V2Z 2S3",
+    "addr:province": "BC",
+    "addr:street": "23422 47 Ave",
+    "amenity": "childcare",
+    "name": "Strawberry Patch Children's Centre",
+    "opening_hours": "Mo-Fr 07:00-17:30",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "phone": "+1 604-514-3150",
+    "website": "https://strawberrypatchchildrenscentre.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9834157532,
+  "lat": 49.2932407,
+  "lon": -123.1410828,
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "node",
+  "id": 9896739968,
+  "lat": 49.2231799,
+  "lon": -122.9413972,
+  "tags": {
+    "addr:housenumber": "7355",
+    "addr:street": "Canada Way",
+    "addr:unit": "103",
+    "amenity": "childcare",
+    "name": "St. Matthews Day Care Society",
+    "operator": "St. Matthews Day Care Society"
+  }
+},
+{
+  "type": "node",
+  "id": 9953209565,
+  "lat": 49.2666073,
+  "lon": -122.7762780,
+  "tags": {
+    "addr:housenumber": "6108",
+    "addr:street": "Shaughnessy Street",
+    "addr:unit": "2850",
+    "amenity": "childcare",
+    "name": "Pure Play Child Care",
+    "operator": "Pure Play Child Care",
+    "operator:type": "private",
+    "phone": "+1 250-449-1755",
+    "website": "https://pureplaychildcare.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9956155668,
+  "lat": 49.2124722,
+  "lon": -122.9212713,
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Academics PreKindergarten"
+  }
+},
+{
+  "type": "node",
+  "id": 9959011028,
+  "lat": 49.1043265,
+  "lon": -122.7307742,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:country": "CA",
+    "addr:housenumber": "5615",
+    "addr:postcode": "V3S 4H9",
+    "addr:province": "BC",
+    "addr:street": "177B Street",
+    "amenity": "kindergarten",
+    "name": "Universal Kidz Montessori Childcare",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "operator": "Winsy Lam",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-604-372-3556",
+    "website": "https://www.universalkidzmontessori.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10084914526,
+  "lat": 49.2880516,
+  "lon": -123.1227570,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1170",
+    "addr:province": "BC",
+    "addr:street": "West Pender Street",
+    "amenity": "childcare",
+    "check_date": "2026-11-15",
+    "name": "Sapphire Children's Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10094888258,
+  "lat": 49.0563889,
+  "lon": -122.4477742,
+  "tags": {
+    "addr:housenumber": "28040",
+    "addr:postcode": "V4X 1K7",
+    "addr:street": "Fraser Highway",
+    "addr:unit": "110",
+    "amenity": "childcare",
+    "branch": "Aldergrove/Abbotsford",
+    "brand": "Learn n'Play Childcare Centre",
+    "level": "0",
+    "name": "Learn n'Play Childcare Centre",
+    "website": "https://learnplaychildcare.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10101921000,
+  "lat": 49.2117465,
+  "lon": -122.9242810,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Children's Learning Centre",
+    "operator": "Children's Learning Centre Ltd.",
+    "operator:type": "private",
+    "phone": "+1-604-805-2402",
+    "start_date": "2019"
+  }
+},
+{
+  "type": "node",
+  "id": 10114533621,
+  "lat": 49.2053965,
+  "lon": -122.9109289,
+  "tags": {
+    "addr:city": "New Westminster",
+    "addr:housenumber": "600",
+    "addr:street": "Royal Avenue",
+    "amenity": "kindergarten",
+    "check_date": "2026-08-01",
+    "name": "Mongio"
+  }
+},
+{
+  "type": "node",
+  "id": 10124842813,
+  "lat": 49.2137925,
+  "lon": -122.9000264,
+  "tags": {
+    "addr:housenumber": "236",
+    "addr:street": "Ross Drive",
+    "amenity": "childcare",
+    "name": "Kids Child Care"
+  }
+},
+{
+  "type": "node",
+  "id": 10125469837,
+  "lat": 49.2123635,
+  "lon": -122.9223530,
+  "tags": {
+    "addr:unit": "243",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "level": "2",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA Early Childcare",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10205031871,
+  "lat": 49.1186786,
+  "lon": -122.6714096,
+  "tags": {
+    "amenity": "childcare",
+    "level": "0",
+    "name": "Creative Kids"
+  }
+},
+{
+  "type": "node",
+  "id": 10208592258,
+  "lat": 49.1157868,
+  "lon": -122.6794380,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Jellybean Park"
+  }
+},
+{
+  "type": "node",
+  "id": 10218728980,
+  "lat": 49.1155486,
+  "lon": -122.6812350,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Creative Kids Learning Centers"
+  }
+},
+{
+  "type": "node",
+  "id": 10220651752,
+  "lat": 49.2036884,
+  "lon": -122.9099119,
+  "tags": {
+    "addr:city": "New Westminster",
+    "addr:housenumber": "631",
+    "addr:province": "BC",
+    "addr:street": "Carnarvon Street",
+    "addr:unit": "102",
+    "amenity": "childcare",
+    "check_date:opening_hours": "2026-04-08",
+    "name": "Petite Academy",
+    "opening_hours:signed": "no",
+    "phone": "+1-778-773-5695",
+    "website": "http://www.petiteacademy.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 10277105685,
+  "lat": 49.2086625,
+  "lon": -122.9205210,
+  "tags": {
+    "addr:housenumber": "401",
+    "addr:street": "Eighth Street",
+    "addr:unit": "160",
+    "amenity": "childcare",
+    "check_date": "2026-02-19",
+    "name": "ABC Academy",
+    "phone": "+1-604-805-2402",
+    "start_date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 10297692793,
+  "lat": 49.2076436,
+  "lon": -122.9309120,
+  "tags": {
+    "addr:housenumber": "602",
+    "addr:street": "Twelfth Street",
+    "amenity": "childcare",
+    "check_date": "2024-11-17",
+    "name": "We Care Child Care"
+  }
+},
+{
+  "type": "node",
+  "id": 10301614083,
+  "lat": 49.1600124,
+  "lon": -122.7792250,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "8645",
+    "addr:postcode": "V4N 1G4",
+    "addr:province": "BC",
+    "addr:street": "160 Street",
+    "addr:unit": "201",
+    "amenity": "kindergarten",
+    "level": "1",
+    "name": "Urban Kids Montessori"
+  }
+},
+{
+  "type": "node",
+  "id": 10309154874,
+  "lat": 49.2825498,
+  "lon": -123.1308100,
+  "tags": {
+    "addr:housenumber": "1160",
+    "addr:street": "Comox Street",
+    "addr:unit": "1",
+    "amenity": "childcare",
+    "name": "Precious Moments Family Day Care",
+    "opening_hours": "Mo-Th 08:30-16:30"
+  }
+},
+{
+  "type": "node",
+  "id": 10314275442,
+  "lat": 49.2045439,
+  "lon": -122.9297572,
+  "tags": {
+    "addr:housenumber": "1310",
+    "addr:street": "Cariboo Street",
+    "addr:unit": "526",
+    "amenity": "childcare",
+    "name": "Montessori Minds Children's Centre",
+    "website": "https://montessoriminds.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 10671663083,
+  "lat": 49.2249994,
+  "lon": -123.0316808,
+  "tags": {
+    "addr:housenumber": "3403",
+    "addr:street": "East 49th Avenue",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "email": "info.littleoakmontessori@gmail.com",
+    "name": "Little Oak Montessori",
+    "pedagogy": "montessori",
+    "phone": "+1-778-928-8635",
+    "preschool": "yes",
+    "website": "https://littleoakchildcare.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 10733790118,
+  "lat": 49.2227021,
+  "lon": -122.9146761,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2025-03-24",
+    "level": "0"
+  }
+},
+{
+  "type": "node",
+  "id": 10767301502,
+  "lat": 49.2252737,
+  "lon": -122.9383128,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Eagles Learning"
+  }
+},
+{
+  "type": "node",
+  "id": 10812714542,
+  "lat": 49.2541594,
+  "lon": -122.8938337,
+  "tags": {
+    "addr:unit": "204",
+    "amenity": "childcare",
+    "name": "Little Words Studio"
+  }
+},
+{
+  "type": "node",
+  "id": 10828841321,
+  "lat": 49.2104033,
+  "lon": -122.9334549,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Growing Hands Childcare Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 10907256087,
+  "lat": 49.2606280,
+  "lon": -123.1169494,
+  "tags": {
+    "addr:housenumber": "555",
+    "addr:street": "West 12th Avenue",
+    "addr:unit": "155",
+    "amenity": "childcare",
+    "name": "Jump Gymnastics",
+    "opening_hours": "Mo-Th 09:00-20:00; Fr 09:00-18:30; Sa, Su 09:00-18:00",
+    "sport": "gymnastics",
+    "website": "https://www.jumpgymnastics.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 10948420343,
+  "lat": 49.0487188,
+  "lon": -122.7864595,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "15715",
+    "addr:postcode": "V3Z 2L5",
+    "addr:province": "BC",
+    "addr:street": "Croydon Drive",
+    "addr:unit": "102",
+    "amenity": "childcare",
+    "level": "0",
+    "name": "Kid & Company",
+    "opening_hours": "Mo-Fr 06:30-18:00",
+    "phone": "+1-778-294-2262",
+    "website": "https://kidsandcompany.com/locations/morgan-crossing/"
+  }
+},
+{
+  "type": "node",
+  "id": 11068900558,
+  "lat": 49.1057577,
+  "lon": -122.7334578,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:country": "CA",
+    "addr:housenumber": "17720",
+    "addr:postcode": "V3S 1H2",
+    "addr:province": "BC",
+    "addr:street": "57 Avenue",
+    "amenity": "childcare",
+    "name": "KidSpot Surrey",
+    "opening_hours": "Mo-Su 07:30-17:30",
+    "operator": "Winsy Lam",
+    "payment:cash": "yes",
+    "payment:cheque": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+1-604-256-7768",
+    "website": "https://kidspotsurrey.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11134574742,
+  "lat": 49.2523073,
+  "lon": -123.1224978,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Douglas Park Preschool",
+    "phone": "+1-604-257-8134",
+    "preschool": "yes",
+    "website": "https://douglasparkcc.org/facilities/licensed-preschool/"
+  }
+},
+{
+  "type": "node",
+  "id": 11150959881,
+  "lat": 49.2537194,
+  "lon": -123.1233481,
+  "tags": {
+    "addr:housenumber": "845",
+    "addr:postcode": "V5Z 1Y3",
+    "addr:street": "West 20th Avenue",
+    "amenity": "childcare",
+    "contact:facebook": "bambinisplayroom",
+    "email": "lisa@douglasparkacademy.com",
+    "name": "Douglas Park Academy",
+    "phone": "+1 604 428 5472",
+    "website": "https://douglasparkacademy.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11161976024,
+  "lat": 49.2339912,
+  "lon": -123.0069233,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2023-09-01",
+    "name": "Seeds"
+  }
+},
+{
+  "type": "node",
+  "id": 11163546577,
+  "lat": 49.2637262,
+  "lon": -123.0312618,
+  "tags": {
+    "amenity": "kindergarten",
+    "max_age": "5",
+    "min_age": "3",
+    "name": "Thunderbird Preschool",
+    "phone": "+1-604-713-1827",
+    "preschool": "yes",
+    "website": "https://www.thunderbirdcc.ca/programs/licensed-preschool/"
+  }
+},
+{
+  "type": "node",
+  "id": 11327867304,
+  "lat": 49.1344391,
+  "lon": -122.6534809,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:province": "BC",
+    "addr:street": "72 Avenue",
+    "amenity": "childcare",
+    "name": "Covenant Kids Christian Daycare",
+    "website": "https://www.willoughbychurch.com/ministries/daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 11389122225,
+  "lat": 49.2498963,
+  "lon": -123.0185405,
+  "tags": {
+    "addr:housenumber": "3855",
+    "addr:street": "Sunset Street",
+    "amenity": "kindergarten",
+    "max_age": "5",
+    "min_age": "2.5",
+    "name": "Beehouse Montessori Daycare",
+    "pedagogy": "montessori",
+    "phone": "+1-604-433-9760",
+    "preschool": "yes",
+    "website": "https://www.beehousedaycare.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11399356791,
+  "lat": 49.2035710,
+  "lon": -122.9498689,
+  "tags": {
+    "addr:housenumber": "826",
+    "addr:street": "Twentieth Street",
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 11421601833,
+  "lat": 49.3384239,
+  "lon": -123.1045404,
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Highlands Preschool",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11445759443,
+  "lat": 49.2785268,
+  "lon": -122.8067001,
+  "tags": {
+    "addr:city": "Coquitlam",
+    "addr:housenumber": "2773",
+    "addr:province": "BC",
+    "addr:street": "Barnet Highway",
+    "addr:unit": "16",
+    "amenity": "childcare",
+    "name": "Nurseery Rhymes"
+  }
+},
+{
+  "type": "node",
+  "id": 11464737020,
+  "lat": 49.2250657,
+  "lon": -123.0553954,
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2551",
+    "addr:postcode": "V5S 1J6",
+    "addr:province": "BC",
+    "addr:street": "East 49th Avenue",
+    "amenity": "childcare",
+    "name": "New Hope Child Care"
+  }
+},
+{
+  "type": "node",
+  "id": 11523553050,
+  "lat": 49.1647774,
+  "lon": -122.6610460,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "8912",
+    "addr:province": "BC",
+    "addr:street": "202 Street",
+    "addr:unit": "200",
+    "amenity": "childcare",
+    "name": "StrongSteps Children's Learning Centre",
+    "phone": "+1-778-960-2273"
+  }
+},
+{
+  "type": "node",
+  "id": 11580596164,
+  "lat": 49.2339041,
+  "lon": -123.0149266,
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten"
+  }
+},
+{
+  "type": "node",
+  "id": 11612198026,
+  "lat": 49.2807593,
+  "lon": -122.9940870,
+  "tags": {
+    "addr:housenumber": "4838",
+    "addr:street": "Hastings Street",
+    "amenity": "kindergarten",
+    "check_date": "2026-10-01",
+    "name": "Next Prep Academy",
+    "phone": "+1-604-653-6398",
+    "website": "https://nextprep.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 11629826228,
+  "lat": 49.2034877,
+  "lon": -122.9097258,
+  "tags": {
+    "addr:housenumber": "632",
+    "addr:postcode": "V3M 1E5",
+    "addr:street": "Carnarvon Street",
+    "amenity": "childcare",
+    "check_date": "2025-04-11",
+    "name": "Petite Academy",
+    "website": "http://www.petiteacademy.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 11681836469,
+  "lat": 49.2061986,
+  "lon": -123.0314075,
+  "tags": {
+    "addr:housenumber": "8543",
+    "addr:street": "River District Crossing",
+    "amenity": "kindergarten",
+    "check_date": "2025-11-10",
+    "email": "riverdistrictvan@willowbraechildcare.com",
+    "name": "Willowbrae Academy River District",
+    "phone": "+1 672 971 9010",
+    "website": "https://willowbraechildcareriverdistrictvan.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11715827998,
+  "lat": 49.2504835,
+  "lon": -123.0771580,
+  "tags": {
+    "addr:housenumber": "1346",
+    "addr:street": "Kingsway",
+    "amenity": "childcare",
+    "check_date": "2025-09-13",
+    "name": "Kingcrest Learning Academy",
+    "opening_hours": "Mo-Fr 07:30-20:00",
+    "phone": "+1-604-829-1346",
+    "website": "https://www.kingcrestlearning.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11813263589,
+  "lat": 49.1306660,
+  "lon": -123.0944200,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "11060",
+    "addr:province": "BC",
+    "addr:street": "Horseshoe Way",
+    "addr:unit": "120",
+    "amenity": "childcare",
+    "name": "Redwood Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 11815516325,
+  "lat": 49.0335781,
+  "lon": -122.8030014,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "1715",
+    "addr:postcode": "V4A 4N3",
+    "addr:province": "BC",
+    "addr:street": "152 Street",
+    "amenity": "kindergarten",
+    "amenity:childcare": "yes",
+    "branch": "White Rock",
+    "brand": "Rothewood Academy",
+    "education": "kindergarten",
+    "name": "Rothewood Academy",
+    "phone": "+1-604-531-7677",
+    "website": "https://rothewood.com/our-schools/white-rock-bc"
+  }
+},
+{
+  "type": "node",
+  "id": 11875031963,
+  "lat": 49.2368236,
+  "lon": -123.0216173,
+  "tags": {
+    "addr:housenumber": "3756",
+    "addr:street": "Burke Street",
+    "amenity": "childcare",
+    "check_date": "2026-10-18",
+    "max_age": "5",
+    "min_age": "2",
+    "name": "Creative Tots",
+    "phone": "+1-236-476-2268",
+    "website": "https://www.creativetotsbc.ca/Welcome/index"
+  }
+},
+{
+  "type": "node",
+  "id": 11899067664,
+  "lat": 49.2150370,
+  "lon": -123.0062441,
+  "tags": {
+    "addr:housenumber": "4375",
+    "addr:street": "Rumble Street",
+    "amenity": "childcare",
+    "name": "Fair Haven Children's Centre",
+    "website": "https://gobaci.com/childcare/"
+  }
+},
+{
+  "type": "node",
+  "id": 12026819517,
+  "lat": 49.2833905,
+  "lon": -122.8105361,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2024-06-30",
+    "name": "DreamKids"
+  }
+},
+{
+  "type": "node",
+  "id": 12037125678,
+  "lat": 49.2360559,
+  "lon": -123.1232352,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-10-28",
+    "name": "Garderie L’île aux enfants",
+    "opening_hours": "Mo-Fr 07:45-17:30",
+    "operator": "Fédération des parents francophones de Colombie-Britannique",
+    "website": "https://fpfcb.bc.ca/garderie-lile-aux-enfants-vancouver/"
+  }
+},
+{
+  "type": "node",
+  "id": 12045043429,
+  "lat": 49.3095973,
+  "lon": -123.0694905,
+  "tags": {
+    "addr:housenumber": "350",
+    "addr:street": "East 2nd Street",
+    "amenity": "childcare",
+    "contact:phone": "+1-604-317-2464",
+    "contact:website": "https://kinderbees.ca/",
+    "name": "KinderBees Early Learning Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 12063908882,
+  "lat": 49.2418912,
+  "lon": -123.0279573,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2025-07-26",
+    "name": "Twin Fun Time Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 12187350391,
+  "lat": 49.1625349,
+  "lon": -122.6343943,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "21183",
+    "addr:postcode": "V1M2G5",
+    "addr:province": "BC",
+    "addr:street": "88 Avenue",
+    "addr:unit": "101",
+    "alt_name": "Kidspace Walnut Grove",
+    "amenity": "childcare",
+    "email": "info@kidspacelearningcentres.ca",
+    "facebook": "https://www.facebook.com/kidspacelearningcentres",
+    "name": "Kidspace Dance N' Play",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "website": "https://www.kidspacelearningcentres.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 12207622876,
+  "lat": 49.2347173,
+  "lon": -123.1530015,
+  "tags": {
+    "addr:housenumber": "2031",
+    "addr:street": "West 41st Avenue",
+    "amenity": "kindergarten",
+    "check_date": "2026-04-22",
+    "name": "My Whole Earth Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 12302323810,
+  "lat": 49.2423679,
+  "lon": -123.0274924,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2024-08-30",
+    "name": "Swan"
+  }
+},
+{
+  "type": "node",
+  "id": 12578147284,
+  "lat": 49.2358535,
+  "lon": -123.1234586,
+  "tags": {
+    "amenity": "kindergarten",
+    "email": "inscriptionsvbv@gmail.com",
+    "name": "Prématernelle V'là l'Bon Vent",
+    "operator": "Association des parents de V’là l’Bon Vent",
+    "preschool": "yes",
+    "website": "https://prematernellevbv.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12657866010,
+  "lat": 49.2819783,
+  "lon": -123.0919915,
+  "tags": {
+    "addr:housenumber": "570",
+    "addr:street": "East Cordova Street",
+    "amenity": "childcare",
+    "name": "Seksik",
+    "operator": "Atira Women’s Resource Society",
+    "website": "https://atira.bc.ca/what-we-do/program/seksik-early-care-learning-centre/"
+  }
+},
+{
+  "type": "node",
+  "id": 12724489473,
+  "lat": 49.2629344,
+  "lon": -123.1761535,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Donguri Preschool"
+  }
+},
+{
+  "type": "node",
+  "id": 12748994924,
+  "lat": 49.0223927,
+  "lon": -123.0698860,
+  "tags": {
+    "addr:city": "Delta",
+    "addr:housenumber": "1077",
+    "addr:province": "BC",
+    "addr:street": "56 Street",
+    "addr:unit": "115",
+    "amenity": "kindergarten",
+    "level": "0",
+    "name": "Young Riders",
+    "phone": "+1-778-999-1949;+1-778-995-7639",
+    "preschool": "yes",
+    "website": "https://youngriders.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 12752702164,
+  "lat": 49.0366771,
+  "lon": -123.0701930,
+  "tags": {
+    "addr:city": "Delta",
+    "addr:housenumber": "1835",
+    "addr:province": "BC",
+    "addr:street": "56 Street",
+    "amenity": "childcare",
+    "name": "Kids In Paradise Daycare",
+    "opening_hours": "Mo-Fr 06:00-18:00",
+    "phone": "+1-604-948-5437",
+    "website": "http://www.kidsinparadise.ca/kidsinparadise/"
+  }
+},
+{
+  "type": "node",
+  "id": 12753126279,
+  "lat": 49.0327743,
+  "lon": -123.0692524,
+  "tags": {
+    "addr:city": "Delta",
+    "addr:housenumber": "1631",
+    "addr:province": "BC",
+    "addr:street": "56 Street",
+    "amenity": "childcare",
+    "name": "Sunny Town Learn and Play",
+    "opening_hours": "Mo-Fr 06:45-17:00",
+    "website": "https://www.sunnytownlearnandplay.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 12769103830,
+  "lat": 49.2734124,
+  "lon": -123.1154570,
+  "tags": {
+    "addr:housenumber": "1011",
+    "addr:street": "Marinaside Crescent",
+    "amenity": "childcare",
+    "name": "Queyside Childrens Centre",
+    "operator": "Vancouver Society of Children’s Centres",
+    "operator:short": "VSOCC",
+    "website": "https://vsocc.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 12797047627,
+  "lat": 49.2075997,
+  "lon": -122.9255217,
+  "tags": {
+    "amenity": "childcare",
+    "name": "St. Barnabas Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 12865362853,
+  "lat": 49.1668554,
+  "lon": -123.1361802,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "6380",
+    "addr:province": "BC",
+    "addr:street": "Number 3 Road",
+    "amenity": "childcare",
+    "name": "Seedlings Child Care Centre",
+    "operator": "Aspire Richmond",
+    "operator:type": "private_non_profit",
+    "phone": "+1-604-821-3359"
+  }
+},
+{
+  "type": "node",
+  "id": 12921930749,
+  "lat": 49.1811586,
+  "lon": -123.0862494,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "12720",
+    "addr:province": "BC",
+    "addr:street": "Cameron Drive",
+    "amenity": "childcare",
+    "name": "Lesco Montessori Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 12921930750,
+  "lat": 49.1783283,
+  "lon": -123.0870460,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "12551",
+    "addr:province": "BC",
+    "addr:street": "Jensen Drive",
+    "amenity": "kindergarten",
+    "name": "Creative Art Montessori School",
+    "phone": "+1-604-270-6996",
+    "preschool": "yes",
+    "website": "https://creativeartmontessori.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12921930751,
+  "lat": 49.1780416,
+  "lon": -123.0819607,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "4270",
+    "addr:province": "BC",
+    "addr:street": "Wyne Crescent",
+    "amenity": "childcare",
+    "name": "Angels at Home Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 13004900197,
+  "lat": 49.1247631,
+  "lon": -123.1829232,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Stars of Tomorrow Early Learning"
+  }
+},
+{
+  "type": "node",
+  "id": 13057270763,
+  "lat": 49.2177653,
+  "lon": -122.5912924,
+  "tags": {
+    "addr:unit": "200",
+    "amenity": "childcare",
+    "contact:email": "info@nextlevelcc.ca",
+    "contact:facebook": "https://www.facebook.com/nextlevelchildcareinc/",
+    "contact:phone": "+1-604-300-7122;+1-604-380-4060",
+    "contact:website": "https://www.nextlevelcc.ca/contact-us",
+    "name": "Next Level Childcare",
+    "opening_hours": "Mo-Su07:00-18:00;Dec25,Jan01 closed",
+    "website": "https://www.nextlevelcc.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 13058918644,
+  "lat": 49.0379322,
+  "lon": -123.0679212,
+  "tags": {
+    "addr:housenumber": "1988",
+    "addr:street": "56 Street",
+    "amenity": "kindergarten",
+    "name": "First Steps Preschool",
+    "preschool": "yes",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 13058918645,
+  "lat": 49.0349455,
+  "lon": -123.0587567,
+  "tags": {
+    "addr:housenumber": "5955",
+    "addr:street": "17A Avenue",
+    "amenity": "kindergarten",
+    "name": "Sandpiper Preschool",
+    "phone": "+1-236-883-1234",
+    "preschool": "yes",
+    "website": "https://www.sandpiperpreschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13075323956,
+  "lat": 49.2195166,
+  "lon": -123.0463332,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Garderie Tartine et Chocolat",
+    "opening_hours": "Mo-Fr 08:00-17:30",
+    "operator": "Fédération des parents francophones de Colombie-Britannique",
+    "website": "https://lepharecb.ca/garderie-tartine-et-chocolat/"
+  }
+},
+{
+  "type": "node",
+  "id": 13075323958,
+  "lat": 49.2188579,
+  "lon": -123.0463251,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Garderie Le Parasol",
+    "opening_hours": "Mo-Fr 15:00-18:00",
+    "website": "https://www.le-parasol.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13184980705,
+  "lat": 49.0403229,
+  "lon": -122.8016704,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "2119",
+    "addr:street": "152 Street",
+    "addr:unit": "1",
+    "amenity": "childcare",
+    "name": "B & D Montessori Learning Academy",
+    "source": "City of Surrey 2010 GIS Data",
+    "surrey:addrid": "39717",
+    "surrey:date": "19850801"
+  }
+},
+{
+  "type": "node",
+  "id": 13226678676,
+  "lat": 49.2636748,
+  "lon": -123.1543932,
+  "tags": {
+    "addr:housenumber": "2156",
+    "addr:street": "West Broadway",
+    "addr:unit": "1",
+    "amenity": "childcare",
+    "branch": "Kitsilano",
+    "description": "STEAM-based arts and crafts for kids.",
+    "name": "Steamoji",
+    "website": "https://www.steamoji.com/canada-bc-kitsilano"
+  }
+},
+{
+  "type": "node",
+  "id": 13247269540,
+  "lat": 49.1855975,
+  "lon": -123.1365001,
+  "tags": {
+    "addr:housenumber": "3871",
+    "addr:street": "Number 3 Road",
+    "amenity": "childcare",
+    "name": "Little Moon Childcare Centre",
+    "phone": "+1-604-227-4166",
+    "website": "https://www.littlemoon.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 13263829424,
+  "lat": 49.3287858,
+  "lon": -123.1630271,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Little Legends"
+  }
+},
+{
+  "type": "node",
+  "id": 13305859766,
+  "lat": 49.1318950,
+  "lon": -122.8779881,
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "7086",
+    "addr:street": "124 Street",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Sowing Seeds Preschool",
+    "preschool": "yes",
+    "website": "https://sowingseeds.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 13337254269,
+  "lat": 49.1744906,
+  "lon": -123.1472980,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "6928",
+    "addr:province": "BC",
+    "addr:street": "Pearson Way",
+    "addr:unit": "105",
+    "amenity": "childcare",
+    "name": "SQN Education & Playcare"
+  }
+},
+{
+  "type": "node",
+  "id": 13343399635,
+  "lat": 49.1836278,
+  "lon": -123.0800365,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2025-11-15",
+    "name": "Octopus Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 13378720683,
+  "lat": 49.2152706,
+  "lon": -122.9844781,
+  "tags": {
+    "addr:city": "Burnaby",
+    "addr:housenumber": "5455",
+    "addr:province": "BC",
+    "addr:street": "Rumble Street",
+    "amenity": "childcare",
+    "name": "Burnaby South Childcare",
+    "website": "https://www.burnabyfamilylife.org/burnaby-south"
+  }
+},
+{
+  "type": "node",
+  "id": 13409973849,
+  "lat": 49.2487808,
+  "lon": -122.8202127,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Over The Rainbow",
+    "phone": "+1-604-939-2726",
+    "website": "https://overtherainbowpreschool.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13438822519,
+  "lat": 49.3235961,
+  "lon": -123.0897326,
+  "tags": {
+    "addr:city": "North Vancouver",
+    "addr:housenumber": "1660",
+    "addr:postcode": "V7M 3C2",
+    "addr:province": "BC",
+    "addr:street": "1660 Bewicke Ave",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "StrongStart BC"
+  }
+},
+{
+  "type": "node",
+  "id": 13449206696,
+  "lat": 49.0407431,
+  "lon": -123.0890586,
+  "tags": {
+    "addr:housenumber": "4949",
+    "addr:street": "Canoe Pass Way",
+    "addr:unit": "1836",
+    "amenity": "childcare",
+    "check_date": "2026-03-18",
+    "name": "Rothewood Academy",
+    "website": "https://rothewood.com/our-schools/south-delta-daycare/"
+  }
+},
+{
+  "type": "node",
+  "id": 13454420107,
+  "lat": 49.2217237,
+  "lon": -122.9450637,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Edmonds Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 13625500110,
+  "lat": 49.2676418,
+  "lon": -123.0073318,
+  "tags": {
+    "addr:housenumber": "4397",
+    "addr:street": "Halifax Street",
+    "amenity": "childcare",
+    "check_date": "2026-03-06",
+    "name": "Madison Children's Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13637558311,
+  "lat": 49.1776757,
+  "lon": -123.1388754,
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "7931",
+    "addr:province": "BC",
+    "addr:street": "Alderbridge Way",
+    "addr:unit": "B",
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "name": "Rothewood Academy Richmond City Centre",
+    "phone": "+1-604-279-1818",
+    "preschool": "yes",
+    "website": "https://rothewood.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13683308100,
+  "lat": 49.0594351,
+  "lon": -122.7982535,
+  "tags": {
+    "addr:housenumber": "15300",
+    "addr:street": "Croydon Avenue",
+    "addr:unit": "100",
+    "amenity": "kindergarten",
+    "branch": "South Surrey",
+    "education": "kindergarten",
+    "name": "Academics PreKindergarten",
+    "website": "https://www.academicsprek.com/locations/south-surrey/"
+  }
+},
+{
+  "type": "node",
+  "id": 13704011817,
+  "lat": 49.0531410,
+  "lon": -122.7801714,
+  "tags": {
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 13726526816,
+  "lat": 49.2531846,
+  "lon": -122.8946146,
+  "tags": {
+    "addr:housenumber": "9838",
+    "addr:street": "Cameron Street",
+    "amenity": "childcare",
+    "name": "Cameron Children's Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13738039751,
+  "lat": 49.2456617,
+  "lon": -122.8907557,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Rainforest Learning Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13741105301,
+  "lat": 49.2203890,
+  "lon": -122.6034370,
+  "tags": {
+    "addr:housenumber": "22313",
+    "addr:postcode": "V2X 3C2",
+    "addr:street": "McIntosh Avenue",
+    "amenity": "kindergarten",
+    "name": "Happy Hearts Childcare",
+    "phone": "+1-604-479-2273",
+    "website": "https://happyheartschildcare.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 13762401019,
+  "lat": 49.2354720,
+  "lon": -123.0656771,
+  "tags": {
+    "addr:housenumber": "5393",
+    "addr:street": "Victoria Drive",
+    "amenity": "kindergarten",
+    "check_date": "2026-04-25",
+    "name": "Penpals Montessori Children's House"
+  }
+},
+{
+  "type": "node",
+  "id": 13829912798,
+  "lat": 49.1820418,
+  "lon": -122.8897453,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-05-14",
+    "name": "Caterpillar Fun House",
+    "phone": "+1-778-855-3411"
+  }
+},
+{
+  "type": "node",
+  "id": 13845612450,
+  "lat": 49.1012941,
+  "lon": -122.7995804,
+  "tags": {
+    "amenity": "kindergarten",
+    "education": "kindergarten",
+    "max_age": "5",
+    "min_age": "3",
+    "name": "Roots and Wings Montessori",
+    "website": "https://rootsandwingsbc.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13915368230,
+  "lat": 49.2592168,
+  "lon": -122.8933787,
+  "tags": {
+    "amenity": "childcare",
+    "max_age": "6",
+    "min_age": "2.5",
+    "mobile": "+16044443787",
+    "name": "North Road Montessori",
+    "phone": "+17782326266"
+  }
+},
+{
+  "type": "node",
+  "id": 13987160630,
+  "lat": 49.1876465,
+  "lon": -122.5527843,
+  "tags": {
+    "addr:city": "Maple Ridge",
+    "addr:housenumber": "24133",
+    "addr:postcode": "V2W 2C6",
+    "addr:province": "BC",
+    "addr:street": "102 Avenue",
+    "amenity": "childcare",
+    "name": "Imagination Station"
+  }
+},
+{
+  "type": "node",
+  "id": 14020587332,
+  "lat": 49.1185563,
+  "lon": -122.8020659,
+  "tags": {
+    "addr:housenumber": "6355",
+    "addr:street": "152 Street",
+    "addr:unit": "203,204,205",
+    "amenity": "childcare",
+    "check_date": "2026-07-05",
+    "name": "Creative Kids Learning Centers"
+  }
+},
+{
+  "type": "node",
+  "id": 14028856986,
+  "lat": 49.2231602,
+  "lon": -122.9812757,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-07-18"
+  }
+},
+{
+  "type": "node",
+  "id": 14073409825,
+  "lat": 49.0599229,
+  "lon": -122.7557331,
+  "tags": {
+    "addr:housenumber": "16824",
+    "addr:street": "32 Avenue",
+    "amenity": "childcare",
+    "name": "Alex House Children’s Centre",
+    "operator": "Alex House",
+    "operator:type": "private_non_profit",
+    "website": "https://www.alexhouse.net/our-facilities"
+  }
+},
+{
+  "type": "node",
+  "id": 14177197570,
+  "lat": 49.2802777,
+  "lon": -122.9929713,
+  "tags": {
+    "addr:housenumber": "4890",
+    "addr:street": "Hastings Street",
+    "amenity": "childcare",
+    "check_date": "2026-09-12",
+    "name": "Early Steps",
+    "operator:type": "private",
+    "website": "https://earlysteps.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 14196916390,
+  "lat": 49.2474140,
+  "lon": -123.0988549,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-09-15",
+    "name": "Little Mountain Montessori"
+  }
+},
+{
+  "type": "node",
+  "id": 14213207400,
+  "lat": 49.2384251,
+  "lon": -123.0652146,
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2026-09-24"
+  }
+},
+{
+  "type": "node",
+  "id": 14253638852,
+  "lat": 49.3298454,
+  "lon": -123.0687160,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Olive Grove Childcare Lonsdale"
+  }
+},
+{
+  "type": "node",
+  "id": 14262973594,
+  "lat": 49.2812080,
+  "lon": -122.9979524,
+  "tags": {
+    "addr:street": "Hastings Street",
+    "amenity": "childcare",
+    "name": "Crescendo Childcare Center"
+  }
+},
+{
+  "type": "node",
+  "id": 14278373122,
+  "lat": 49.3198433,
+  "lon": -123.0758587,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Back to Basics Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 14301282687,
+  "lat": 49.3243690,
+  "lon": -123.0835650,
+  "tags": {
+    "amenity": "childcare",
+    "name": "YMCA Mahon Park Childcare"
+  }
+},
+{
+  "type": "node",
+  "id": 14304897339,
+  "lat": 49.3301837,
+  "lon": -123.0810556,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Shine & Grow Learning Center"
+  }
+},
+{
+  "type": "node",
+  "id": 14304914404,
+  "lat": 49.3304294,
+  "lon": -123.0809630,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Jolly Juniors"
+  }
+},
+{
+  "type": "node",
+  "id": 14319232893,
+  "lat": 49.3233076,
+  "lon": -123.0851006,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Mahon Park Childcare Center"
+  }
+},
+{
+  "type": "node",
+  "id": 14400893685,
+  "lat": 49.2408142,
+  "lon": -123.0115039,
+  "tags": {
+    "addr:housenumber": "4176",
+    "addr:street": "Gilpin Crescent",
+    "amenity": "childcare",
+    "check_date": "2026-11-16",
+    "name": "Leela Child Care Center",
+    "phone": "+1-672-380-4022"
+  }
+},
+{
+  "type": "node",
+  "id": 14400893686,
+  "lat": 49.2458644,
+  "lon": -123.0196345,
+  "tags": {
+    "addr:housenumber": "3806",
+    "addr:street": "Pine Street",
+    "amenity": "childcare",
+    "check_date": "2026-11-17",
+    "name": "Raise N Rise",
+    "phone": "+1-778-242-5618"
+  }
+},
+{
+  "type": "node",
+  "id": 14404472817,
+  "lat": 49.3118384,
+  "lon": -123.0485158,
+  "tags": {
+    "addr:housenumber": "555",
+    "addr:street": "Kennard Avenue",
+    "amenity": "childcare",
+    "name": "NSNH Cloverley Child Care Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 14414913147,
+  "lat": 49.1529969,
+  "lon": -122.6429468,
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "20901",
+    "addr:postcode": "V2Y 0W8",
+    "addr:province": "BC",
+    "addr:street": "83 Avenue",
+    "addr:unit": "100",
+    "amenity": "childcare",
+    "branch": "Langley",
+    "email": "info@illuminelearning.ca",
+    "name": "Illumine Learning Centre",
+    "phone": "+1- 604-318-9101",
+    "website": "https://illuminelearning.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 14422439563,
+  "lat": 49.2121962,
+  "lon": -122.9227194,
+  "tags": {
+    "addr:unit": "251",
+    "amenity": "childcare",
+    "level": "2",
+    "name": "Hannababy"
+  }
+},
+{
+  "type": "node",
+  "id": 14428892020,
+  "lat": 49.3224833,
+  "lon": -123.0714175,
+  "tags": {
+    "amenity": "childcare",
+    "name": "Park Place Montessori"
+  }
+},
+{
+  "type": "node",
+  "id": 14440687114,
+  "lat": 49.3264262,
+  "lon": -123.0669396,
+  "tags": {
+    "addr:postcode": "V7L2Z2",
+    "amenity": "childcare",
+    "check_date": "2026-12-11",
+    "check_date:opening_hours": "2026-12-11",
+    "email": "maggie@goldenstarsclub.ca",
+    "name": "Golden Stars Early Learning Centre",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "phone": "+16043632373",
+    "website": "https://www.goldenstarsclub.ca"
+  }
+},
+{
+  "type": "node",
+  "id": 14449342143,
+  "lat": 49.2174933,
+  "lon": -122.6189291,
+  "tags": {
+    "addr:housenumber": "21755",
+    "addr:street": "Lougheed Highway",
+    "addr:unit": "101",
+    "amenity": "childcare",
+    "name": "Happy Ridge Early Learning Academy",
+    "website": "http://happyridge.ca/"
+  }
+},
+{
+  "type": "node",
+  "id": 14456767601,
+  "lat": 49.3240544,
+  "lon": -123.0813746,
+  "tags": {
+    "amenity": "childcare",
+    "name": "British Hills Montessori Daycare"
+  }
+},
+{
+  "type": "node",
+  "id": 14488098552,
+  "lat": 49.2203774,
+  "lon": -122.6037687,
+  "tags": {
+    "addr:housenumber": "22313",
+    "addr:postcode": "V2X 3C2",
+    "addr:street": "McIntosh Avenue",
+    "amenity": "kindergarten",
+    "name": "Happy Hearts Childcare",
+    "phone": "+1-604-479-2273",
+    "website": "https://happyheartschildcare.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 49709493,
+  "center": {
+    "lat": 49.2932495,
+    "lon": -123.1410465
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "975",
+    "addr:province": "BC",
+    "addr:street": "Lagoon Drive",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2023-11-13",
+    "name": "Pooh Corner Daycare",
+    "phone": "+1-604-684-9734",
+    "roof:colour": "#615853"
+  }
+},
+{
+  "type": "way",
+  "id": 88289514,
+  "center": {
+    "lat": 49.2195039,
+    "lon": -122.9279134
+  },
+  "tags": {
+    "addr:housenumber": "7870",
+    "addr:street": "6th Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Toma's Montessori Childcare",
+    "phone": "+1-604-553-6116"
+  }
+},
+{
+  "type": "way",
+  "id": 88316976,
+  "center": {
+    "lat": 49.2597492,
+    "lon": -123.1234319
+  },
+  "tags": {
+    "addr:housenumber": "899",
+    "addr:street": "West 13th Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2024-10-01",
+    "name": "Child Care Centre",
+    "operator": "Vancouver General Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 93553714,
+  "center": {
+    "lat": 49.2114559,
+    "lon": -122.9177706
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2026-02-27",
+    "name": "Royal Academy",
+    "start_date": "1975"
+  }
+},
+{
+  "type": "way",
+  "id": 98821298,
+  "center": {
+    "lat": 49.2599979,
+    "lon": -123.2352839
+  },
+  "tags": {
+    "addr:housenumber": "5655",
+    "addr:street": "Osoyoos Crescent",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Salal",
+    "source": "UBC Plant Ops 2011",
+    "ubc:building_num": "205"
+  }
+},
+{
+  "type": "way",
+  "id": 98822066,
+  "center": {
+    "lat": 49.2602603,
+    "lon": -123.2347458
+  },
+  "tags": {
+    "addr:city": "University Endowment Lands",
+    "addr:housenumber": "5615",
+    "addr:province": "BC",
+    "addr:street": "Osoyoos Crescent",
+    "addr:unit": "CCS5",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Sandpiper/Auklet",
+    "source": "UBC Plant Ops 2011;local knowledge",
+    "ubc:building_num": "206",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 98822755,
+  "center": {
+    "lat": 49.2608891,
+    "lon": -123.2347233
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Acadia",
+    "source": "UBC Plant Ops 2011",
+    "ubc:building_num": "207"
+  }
+},
+{
+  "type": "way",
+  "id": 132311008,
+  "center": {
+    "lat": 49.1909118,
+    "lon": -122.9364006
+  },
+  "tags": {
+    "addr:housenumber": "527",
+    "addr:street": "Ewen Avenue",
+    "amenity": "kindergarten",
+    "building": "house",
+    "building:levels": "3",
+    "name": "Ewen Childcare",
+    "phone": "+1-604-916-3178"
+  }
+},
+{
+  "type": "way",
+  "id": 132391125,
+  "center": {
+    "lat": 49.1924786,
+    "lon": -122.9324299
+  },
+  "tags": {
+    "addr:housenumber": "401",
+    "addr:street": "Ewen Avenue",
+    "amenity": "kindergarten",
+    "building": "yes",
+    "isced:level": "0",
+    "min_age": "30 months",
+    "name": "Merseyside Montessori House",
+    "phone": "+1-604-517-1117"
+  }
+},
+{
+  "type": "way",
+  "id": 155384337,
+  "center": {
+    "lat": 49.2253696,
+    "lon": -122.9891864
+  },
+  "tags": {
+    "addr:housenumber": "5175",
+    "addr:street": "Kingsway",
+    "amenity": "childcare",
+    "building": "retail",
+    "building:levels": "1",
+    "check_date": "2026-07-18",
+    "roof:levels": "0",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 158271046,
+  "center": {
+    "lat": 49.2217216,
+    "lon": -123.0060373
+  },
+  "tags": {
+    "addr:housenumber": "4378",
+    "addr:street": "Imperial Street",
+    "amenity": "childcare",
+    "building": "retail",
+    "name": "Little Town Childcare",
+    "survey:date": "2022-07-20",
+    "website": "https://littletownchildcare.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 159473008,
+  "center": {
+    "lat": 49.2790022,
+    "lon": -122.9090469
+  },
+  "tags": {
+    "addr:housenumber": "9075",
+    "addr:street": "Highland Court",
+    "amenity": "childcare",
+    "check_date": "2026-03-03",
+    "name": "Univercity Childcare Centre",
+    "short_name": "UCC"
+  }
+},
+{
+  "type": "way",
+  "id": 159936389,
+  "center": {
+    "lat": 49.2173822,
+    "lon": -122.9209465
+  },
+  "tags": {
+    "addr:city": "New Westminster",
+    "addr:housenumber": "737",
+    "addr:street": "Fourth Street",
+    "amenity": "kindergarten",
+    "building": "house",
+    "building:levels": "2",
+    "check_date": "2026-04-15",
+    "education": "kindergarten",
+    "name": "Glenbrooke Daycare",
+    "roof:levels": "1",
+    "website": "https://glenbrookedaycare.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 161531386,
+  "center": {
+    "lat": 49.1584936,
+    "lon": -122.8909494
+  },
+  "tags": {
+    "addr:city": "Delta",
+    "addr:housenumber": "8555",
+    "addr:postcode": "V4C6R2",
+    "addr:street": "Scott Road",
+    "addr:unit": "2",
+    "amenity": "childcare",
+    "check_date": "2025-05-26",
+    "name": "MamaCare DayCare"
+  }
+},
+{
+  "type": "way",
+  "id": 180060065,
+  "center": {
+    "lat": 49.1672029,
+    "lon": -122.6661038
+  },
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "20090",
+    "addr:postcode": "V1M 3Y9",
+    "addr:province": "BC",
+    "addr:street": "91A Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Happyland Early Learning",
+    "opening_hours": "Mo-Su 07:30-17:30",
+    "phone": "+1-778-995-6997",
+    "website": "https://happylandlearningcentre.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 192567104,
+  "center": {
+    "lat": 49.1573097,
+    "lon": -122.6371302
+  },
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "21150",
+    "addr:postcode": "V1M2M4",
+    "addr:street": "85 Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Sunflower Montessori",
+    "website": "https://angiemontessori.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 237320825,
+  "center": {
+    "lat": 49.2593443,
+    "lon": -122.9555204
+  },
+  "tags": {
+    "addr:housenumber": "2830",
+    "addr:street": "Bainbridge Avenue",
+    "amenity": "childcare",
+    "building": "retail",
+    "name": "Brightstart Burnaby",
+    "opening_hours": "Mo-Fr 07:30-17:30",
+    "operator": "Kids & Company",
+    "operator:type": "private",
+    "phone": "+1-604-563-2855",
+    "website": "https://kidsandcompany.com/locations/burnaby/"
+  }
+},
+{
+  "type": "way",
+  "id": 256668788,
+  "center": {
+    "lat": 49.1750299,
+    "lon": -122.6653459
+  },
+  "tags": {
+    "addr:city": "Langley",
+    "addr:housenumber": "9497",
+    "addr:postcode": "V1M 4A5",
+    "addr:province": "BC",
+    "addr:street": "201 Street",
+    "addr:unit": "2",
+    "amenity": "childcare",
+    "branch": "Langley North",
+    "building": "yes",
+    "building:levels": "1",
+    "email": "northlangley@lnpchildcare.com",
+    "name": "Learn n' Play Childcare Centre",
+    "opening_hours": "Mo-Fr 06:30-17:30; Sa-Su off",
+    "phone": "+1-604-389-2049",
+    "website": "https://learnplaychildcare.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 262486336,
+  "center": {
+    "lat": 49.1331484,
+    "lon": -123.1583358
+  },
+  "tags": {
+    "addr:housenumber": "6020",
+    "addr:postcode": "V7E 2K8",
+    "addr:street": "Steveston Highway",
+    "amenity": "childcare",
+    "building": "kindergarten",
+    "building:levels": "2",
+    "email": "southcentralmontessori@hotmail.com",
+    "name": "South Central Montessori Child Care",
+    "phone": "+1 778 889 0188",
+    "website": "https://centralmontessori.ca"
+  }
+},
+{
+  "type": "way",
+  "id": 272968527,
+  "center": {
+    "lat": 49.2646948,
+    "lon": -122.8122435
+  },
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 272968528,
+  "center": {
+    "lat": 49.2646948,
+    "lon": -122.8122435
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Ranch Park Kids Place"
+  }
+},
+{
+  "type": "way",
+  "id": 281242643,
+  "center": {
+    "lat": 49.2406573,
+    "lon": -123.0577136
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2355",
+    "addr:street": "East 30th Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Terry Tayler Early Learning and Care"
+  }
+},
+{
+  "type": "way",
+  "id": 304049437,
+  "center": {
+    "lat": 49.2883112,
+    "lon": -122.7936814
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "building": "yes",
+    "name": "Daycare"
+  }
+},
+{
+  "type": "way",
+  "id": 310455042,
+  "center": {
+    "lat": 49.2295096,
+    "lon": -122.8930475
+  },
+  "tags": {
+    "addr:housenumber": "427",
+    "addr:street": "East Columbia Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2025-12-05",
+    "name": "Tulip Childcare"
+  }
+},
+{
+  "type": "way",
+  "id": 310455043,
+  "center": {
+    "lat": 49.2268248,
+    "lon": -122.8932038
+  },
+  "tags": {
+    "addr:housenumber": "335",
+    "addr:street": "East Columbia Street",
+    "amenity": "childcare",
+    "building": "retail",
+    "building:levels": "1",
+    "check_date": "2026-08-30",
+    "name": "Learn n Play Daycare",
+    "phone": "+1-604-553-0461",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 313296601,
+  "center": {
+    "lat": 49.2762537,
+    "lon": -123.1336916
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1475",
+    "addr:province": "BC",
+    "addr:street": "Burrard Street",
+    "amenity": "childcare",
+    "building": "commercial",
+    "building:levels": "2",
+    "name": "Little Beach YMCA Child Care",
+    "roof:colour": "#9D9A95",
+    "roof:shape": "flat",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 313908198,
+  "center": {
+    "lat": 49.2723662,
+    "lon": -123.1264200
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1451",
+    "addr:province": "BC",
+    "addr:street": "Homer Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Sea Star's Children Centre",
+    "roof:colour": "#bfbfbf"
+  }
+},
+{
+  "type": "way",
+  "id": 318631544,
+  "center": {
+    "lat": 49.2549785,
+    "lon": -123.1148550
+  },
+  "tags": {
+    "addr:housenumber": "3396",
+    "addr:street": "Cambie Street",
+    "amenity": "kindergarten",
+    "building": "commercial",
+    "building:levels": "1",
+    "check_date": "2024-11-08",
+    "name": "Westside Montessori",
+    "phone": "+1-604-731-6594",
+    "preschool": "yes",
+    "smoking": "no",
+    "website": "https://www.westsidemontessori.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 322036141,
+  "center": {
+    "lat": 49.2537329,
+    "lon": -123.0741220
+  },
+  "tags": {
+    "addr:housenumber": "1461",
+    "addr:postcode": "V5N 2H7",
+    "addr:street": "East 19th Avenue",
+    "amenity": "kindergarten",
+    "building": "yes",
+    "education": "kindergarten",
+    "name": "Community Montessori Preschool and Kindergarten",
+    "operator": "Community Association of Montessori Parents",
+    "phone": "+1-604-874-4622",
+    "preschool": "yes",
+    "short_name": "CMCC",
+    "website": "https://www.communitymontessori.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 356842413,
+  "center": {
+    "lat": 49.2318065,
+    "lon": -123.0914238
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "John Oliver Preschool",
+    "preschool": "yes",
+    "website": "https://www.facebook.com/John-Oliver-Preschool-194571110594410/"
+  }
+},
+{
+  "type": "way",
+  "id": 357087217,
+  "center": {
+    "lat": 49.2672045,
+    "lon": -123.2038674
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Quadra Daycare"
+  }
+},
+{
+  "type": "way",
+  "id": 357599093,
+  "center": {
+    "lat": 49.1699296,
+    "lon": -123.1413588
+  },
+  "tags": {
+    "addr:housenumber": "7420",
+    "addr:postcode": "V6X 1A1",
+    "addr:street": "Westminster Highway",
+    "amenity": "kindergarten",
+    "building": "yes",
+    "name": "Genius Education Academy",
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "phone": "+1-604-808-8219",
+    "preschool": "yes",
+    "website": "https://geniuseducationacademy.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 358048947,
+  "center": {
+    "lat": 49.2388781,
+    "lon": -123.0499912
+  },
+  "tags": {
+    "addr:housenumber": "2708",
+    "addr:postcode": "V5R 4S9",
+    "addr:street": "Duke Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Duke Street Early Learning and Care",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "operator": "Collingwood Neighbourhood House",
+    "website": "https://www.cnh.bc.ca/childcare/early-learning-care/"
+  }
+},
+{
+  "type": "way",
+  "id": 374990040,
+  "center": {
+    "lat": 49.2905268,
+    "lon": -123.0515659
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Harbourview Daycare"
+  }
+},
+{
+  "type": "way",
+  "id": 375193623,
+  "center": {
+    "lat": 49.2897286,
+    "lon": -122.8009809
+  },
+  "tags": {
+    "addr:city": "Coquitlam",
+    "addr:housenumber": "2910",
+    "addr:postcode": "V3B 2W3",
+    "addr:street": "Walton Avenue",
+    "amenity": "kindergarten",
+    "name": "Canyon Springs Montessori School",
+    "opening_hours": "Mo-Fr 07:30-17:45",
+    "phone": "+1-604-945-0566",
+    "website": "https://canyonspringsmontessori.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 388961647,
+  "center": {
+    "lat": 49.3244453,
+    "lon": -123.1468576
+  },
+  "tags": {
+    "addr:housenumber": "1093",
+    "addr:street": "Argyle Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Ambleside Park Child Care Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 391122667,
+  "center": {
+    "lat": 49.2040753,
+    "lon": -122.9322840
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2026-10-05",
+    "name": "Fraser Montessori Daycare Inc"
+  }
+},
+{
+  "type": "way",
+  "id": 391124836,
+  "center": {
+    "lat": 49.2028439,
+    "lon": -122.9116544
+  },
+  "tags": {
+    "addr:housenumber": "725",
+    "addr:street": "Carnarvon Street",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "building": "yes",
+    "building:levels": "2",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA",
+    "phone": "+1-604-777-0053",
+    "preschool": "yes",
+    "website": "https://cefa.ca/cefa-find-a-school/new-westminster-downtown/"
+  }
+},
+{
+  "type": "way",
+  "id": 397724502,
+  "center": {
+    "lat": 49.3186185,
+    "lon": -122.9517547
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Deep Cove Parent Participation Preschool"
+  }
+},
+{
+  "type": "way",
+  "id": 397835381,
+  "center": {
+    "lat": 49.3238293,
+    "lon": -122.9531023
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "My Little School"
+  }
+},
+{
+  "type": "way",
+  "id": 398633810,
+  "center": {
+    "lat": 49.3382271,
+    "lon": -123.0379407
+  },
+  "tags": {
+    "addr:housenumber": "3220",
+    "addr:street": "Mountain Highway",
+    "amenity": "kindergarten",
+    "check_date": "2026-05-18",
+    "name": "Lynn Valley Parent Participation Preschool"
+  }
+},
+{
+  "type": "way",
+  "id": 398633814,
+  "center": {
+    "lat": 49.3411226,
+    "lon": -123.0370127
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "building": "yes",
+    "name": "Rainbow Corner Child Care Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 451478382,
+  "center": {
+    "lat": 49.1984180,
+    "lon": -122.8136411
+  },
+  "tags": {
+    "addr:housenumber": "14750",
+    "addr:street": "108 Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Little Birds Infant and Toddler Center",
+    "phone": "+1-778-394-3210",
+    "website": "https://www.facebook.com/littlebirdsdaycarecentre/"
+  }
+},
+{
+  "type": "way",
+  "id": 527963722,
+  "center": {
+    "lat": 49.2429958,
+    "lon": -123.1258049
+  },
+  "tags": {
+    "addr:housenumber": "4698",
+    "addr:postcode": "V6H 3V4",
+    "addr:street": "Oak Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Djavad Mowafaghian Child Care Centre",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "operator": "YMCA",
+    "phone": "+1-604-879-4159",
+    "url": "http://www.phsa.ca/staff-resources/child-care",
+    "website": "https://gv.ymca.ca/Locations/Area-One/South-Vancouver/Djavad-Mowafaghian-Child-Care-Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 537897641,
+  "center": {
+    "lat": 49.1822596,
+    "lon": -122.9618335
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Cranberry Childcare"
+  }
+},
+{
+  "type": "way",
+  "id": 541643881,
+  "center": {
+    "lat": 49.2146653,
+    "lon": -123.0310956
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Champlain Child Development Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 550318995,
+  "center": {
+    "lat": 49.1741466,
+    "lon": -122.8424634
+  },
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "13730",
+    "addr:postcode": "V3V1N1",
+    "addr:province": "BC",
+    "addr:street": "94A Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "A Place To Grow",
+    "operator": "Surrey Hospital Community Childcare Society"
+  }
+},
+{
+  "type": "way",
+  "id": 629833616,
+  "center": {
+    "lat": 49.2616987,
+    "lon": -123.0784277
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "1255",
+    "addr:street": "East 10th Avenue",
+    "amenity": "childcare",
+    "check_date": "2026-05-11",
+    "name": "Bob & Kay Ackles YMCA Nanook House"
+  }
+},
+{
+  "type": "way",
+  "id": 634411410,
+  "center": {
+    "lat": 49.1380038,
+    "lon": -123.1585676
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Sea Song Childcare Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 686460994,
+  "center": {
+    "lat": 49.2618725,
+    "lon": -123.2511368
+  },
+  "tags": {
+    "amenity": "childcare",
+    "check_date": "2023-08-31",
+    "name": "Barn Day Care"
+  }
+},
+{
+  "type": "way",
+  "id": 724661082,
+  "center": {
+    "lat": 49.2606906,
+    "lon": -123.2530105
+  },
+  "tags": {
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 734576849,
+  "center": {
+    "lat": 49.1175865,
+    "lon": -122.6775780
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Tiny Timbers"
+  }
+},
+{
+  "type": "way",
+  "id": 753739639,
+  "center": {
+    "lat": 49.1099279,
+    "lon": -122.7359290
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Lucky Clover Daycare Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 787548526,
+  "center": {
+    "lat": 49.2440735,
+    "lon": -122.9710618
+  },
+  "tags": {
+    "addr:housenumber": "4970",
+    "addr:street": "Canada Way",
+    "amenity": "kindergarten",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "building": "yes",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "CEFA",
+    "phone": "+1-604-299-2373",
+    "preschool": "yes",
+    "website": "https://cefa.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 854608385,
+  "center": {
+    "lat": 49.2090245,
+    "lon": -122.9592825
+  },
+  "tags": {
+    "addr:housenumber": "7500",
+    "addr:street": "Hanna Court",
+    "amenity": "childcare",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-01-21",
+    "name": "Taylor Park Children's Centre",
+    "roof:shape": "quadruple_saltbox"
+  }
+},
+{
+  "type": "way",
+  "id": 854608395,
+  "center": {
+    "lat": 49.2086392,
+    "lon": -122.9598467
+  },
+  "tags": {
+    "addr:housenumber": "7521",
+    "addr:street": "Hanna Court",
+    "amenity": "childcare",
+    "building": "yes",
+    "building:levels": "1",
+    "check_date": "2026-01-21",
+    "name": "Hanna Court Children's Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 856039569,
+  "center": {
+    "lat": 49.0530035,
+    "lon": -122.8824579
+  },
+  "tags": {
+    "addr:housenumber": "2770",
+    "addr:street": "McKenzie Avenue",
+    "amenity": "kindergarten",
+    "name": "Village Montessori"
+  }
+},
+{
+  "type": "way",
+  "id": 899724160,
+  "center": {
+    "lat": 49.1296001,
+    "lon": -122.8775682
+  },
+  "tags": {
+    "addr:housenumber": "6962",
+    "addr:street": "124 Street",
+    "amenity": "childcare",
+    "name": "Khalsa Child Centre Preschool",
+    "religion": "sikh"
+  }
+},
+{
+  "type": "way",
+  "id": 899724161,
+  "center": {
+    "lat": 49.1295588,
+    "lon": -122.8775614
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 917183895,
+  "center": {
+    "lat": 49.2471995,
+    "lon": -122.9742897
+  },
+  "tags": {
+    "addr:housenumber": "4162",
+    "addr:street": "Norland Avenue",
+    "amenity": "childcare",
+    "branch": "Burnaby",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Smilestones",
+    "phone": "+1-604-298-9006",
+    "roof:shape": "pyramidal",
+    "website": "https://www.smilestones.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 921093653,
+  "center": {
+    "lat": 49.1551294,
+    "lon": -122.8143593
+  },
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "14724",
+    "addr:postcode": "V3S 2M5",
+    "addr:province": "BC",
+    "addr:street": "84 Avenue",
+    "amenity": "kindergarten",
+    "name": "Cornerstone Montessori School",
+    "source": "City of Surrey 2010 GIS Data",
+    "surrey:addrid": "91251",
+    "surrey:date": "19850801"
+  }
+},
+{
+  "type": "way",
+  "id": 951582193,
+  "center": {
+    "lat": 49.2176905,
+    "lon": -123.1554449
+  },
+  "tags": {
+    "addr:housenumber": "7505",
+    "addr:postcode": "V6P 5T3",
+    "addr:street": "Arbutus Street",
+    "amenity": "kindergarten",
+    "name": "Arbutus Kids World",
+    "source": "http://www.arbutuskidsworld.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 953573970,
+  "center": {
+    "lat": 49.2640267,
+    "lon": -123.0836838
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Mount pleasant child care society"
+  }
+},
+{
+  "type": "way",
+  "id": 969312350,
+  "center": {
+    "lat": 49.2793351,
+    "lon": -122.9614346
+  },
+  "tags": {
+    "addr:housenumber": "510",
+    "addr:street": "Duncan Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Puddle Splashers",
+    "ref": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 969951367,
+  "center": {
+    "lat": 49.2795091,
+    "lon": -122.9609691
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "ref": "2"
+  }
+},
+{
+  "type": "way",
+  "id": 1010035330,
+  "center": {
+    "lat": 49.2689787,
+    "lon": -122.8605438
+  },
+  "tags": {
+    "addr:city": "Coquitlam",
+    "addr:housenumber": "960",
+    "addr:postcode": "V3J 5C7",
+    "addr:province": "BC",
+    "addr:street": "Lillian Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Harbour View Child Care",
+    "phone": "+1-604-931-3033"
+  }
+},
+{
+  "type": "way",
+  "id": 1023547208,
+  "center": {
+    "lat": 49.3204451,
+    "lon": -123.1106846
+  },
+  "tags": {
+    "addr:city": "District of North Vancouver",
+    "addr:housenumber": "1370",
+    "addr:province": "BC",
+    "addr:street": "Redwood Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Novaco Childcare Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1024622039,
+  "center": {
+    "lat": 49.1917924,
+    "lon": -123.1512815
+  },
+  "tags": {
+    "addr:city": "Richmond",
+    "addr:housenumber": "3033",
+    "addr:postcode": "V7B 0B6",
+    "addr:province": "BC",
+    "addr:street": "Templeton Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Little Wings Day Care Centre",
+    "website": "http://www.littlewingsdaycare.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 1031361726,
+  "center": {
+    "lat": 49.2110473,
+    "lon": -122.9531524
+  },
+  "tags": {
+    "addr:housenumber": "7051",
+    "addr:street": "14th Avenue",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2025-02-09",
+    "name": "Stride Childcare Centre",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1063093526,
+  "center": {
+    "lat": 49.2215183,
+    "lon": -122.6832816
+  },
+  "tags": {
+    "addr:city": "Pitt Meadows",
+    "addr:housenumber": "12030",
+    "addr:postcode": "V3Y 1J6",
+    "addr:province": "BC",
+    "addr:street": "Blakely Road",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Fundamentals Childcare Centre",
+    "phone": "+1-778-670-6630",
+    "website": "https://fundamentalschildcare.ca"
+  }
+},
+{
+  "type": "way",
+  "id": 1065949666,
+  "center": {
+    "lat": 49.2604014,
+    "lon": -123.2365050
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2850",
+    "addr:postcode": "V6T 1S1",
+    "addr:province": "BC",
+    "addr:street": "Salmo Court",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2026-03-25",
+    "name": "Saw-Whet"
+  }
+},
+{
+  "type": "way",
+  "id": 1065949667,
+  "center": {
+    "lat": 49.2604558,
+    "lon": -123.2355138
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2835",
+    "addr:postcode": "V6T 1S1",
+    "addr:province": "BC",
+    "addr:street": "Revelstoke Court",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2026-03-25",
+    "name": "Barish"
+  }
+},
+{
+  "type": "way",
+  "id": 1065949668,
+  "center": {
+    "lat": 49.2608334,
+    "lon": -123.2353347
+  },
+  "tags": {
+    "addr:city": "Vancouver",
+    "addr:housenumber": "2845",
+    "addr:postcode": "V6T 1S1",
+    "addr:province": "BC",
+    "addr:street": "Revelstoke Court",
+    "amenity": "childcare",
+    "building": "yes",
+    "check_date": "2025-11-03",
+    "name": "Willow"
+  }
+},
+{
+  "type": "way",
+  "id": 1091503831,
+  "center": {
+    "lat": 49.2257456,
+    "lon": -122.5917968
+  },
+  "tags": {
+    "addr:city": "Maple Ridge",
+    "addr:housenumber": "12287",
+    "addr:postcode": "V2X 6L4",
+    "addr:street": "Fulton Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "123ABC Montessori Childcare",
+    "note": "A safe, happy and learning environment for your child",
+    "phone": "+1-604-467-0888",
+    "source": "microsoft/BuildingFootprints"
+  }
+},
+{
+  "type": "way",
+  "id": 1122160730,
+  "center": {
+    "lat": 49.2666451,
+    "lon": -123.1514552
+  },
+  "tags": {
+    "addr:housenumber": "2041",
+    "addr:street": "West 6th Avenue",
+    "amenity": "childcare",
+    "name": "Kitsilano Area Childcare Society",
+    "website": "https://www.kaccs.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 1122510967,
+  "center": {
+    "lat": 49.1155804,
+    "lon": -122.6647665
+  },
+  "tags": {
+    "addr:housenumber": "20121B",
+    "addr:postcode": "V3A 5E6",
+    "addr:street": "Willowbrook Drive",
+    "amenity": "kindergarten",
+    "branch": "Langley City Centre",
+    "brand": "CEFA Early Learning",
+    "brand:wikidata": "Q120491807",
+    "building": "commercial",
+    "building:levels": "2",
+    "max_age": "5",
+    "min_age": "1",
+    "name": "Cefa Early Learning",
+    "preschool": "yes",
+    "website": "https://cefa.ca/cefa-find-a-school/langley-city-centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1128134433,
+  "center": {
+    "lat": 49.2391797,
+    "lon": -122.8813482
+  },
+  "tags": {
+    "addr:housenumber": "283",
+    "addr:street": "Hart Street",
+    "amenity": "childcare",
+    "building": "yes",
+    "building:levels": "2",
+    "check_date": "2026-01-15",
+    "name": "Beehouse Montessori Daycare",
+    "roof:shape": "hipped"
+  }
+},
+{
+  "type": "way",
+  "id": 1179785462,
+  "center": {
+    "lat": 49.0599708,
+    "lon": -122.6636616
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1210627168,
+  "center": {
+    "lat": 49.1340845,
+    "lon": -122.6914871
+  },
+  "tags": {
+    "addr:city": "Surrey",
+    "addr:housenumber": "7239",
+    "addr:province": "British Columbia",
+    "addr:street": "192 Street",
+    "amenity": "kindergarten"
+  }
+},
+{
+  "type": "way",
+  "id": 1259778488,
+  "center": {
+    "lat": 49.3361216,
+    "lon": -123.1799541
+  },
+  "tags": {
+    "addr:housenumber": "2455",
+    "addr:postcode": "V7V 1Y2",
+    "addr:street": "Haywood Avenue",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "building:levels": "1",
+    "email": "irwinparktreehouse@gmail.com",
+    "name": "Irwin Park Tree House",
+    "old_name": "Three Acre-Wood Daycare Society",
+    "phone": "+1 604 926 4080",
+    "website": "http://irwinparktreehouse.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1259778494,
+  "center": {
+    "lat": 49.3354302,
+    "lon": -123.1813939
+  },
+  "tags": {
+    "addr:housenumber": "2478",
+    "addr:postcode": "V7V 1Y1",
+    "addr:street": "Haywood Avenue",
+    "amenity": "kindergarten",
+    "building": "kindergarten",
+    "email": "wvcdcdaycare@gmail.com",
+    "name": "West Vancouver Child Development Center",
+    "opening_hours": "Mo-Fr 07:30-18:00; PH off",
+    "phone": "+1 604 926 7072",
+    "website": "https://westvandaycare.org"
+  }
+},
+{
+  "type": "way",
+  "id": 1339961410,
+  "center": {
+    "lat": 49.0120379,
+    "lon": -122.6024254
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "facebook": "https://www.facebook.com/langleyforestschool",
+    "instagram": "https://www.instagram.com/langleyforestschool/",
+    "name": "Langley Forest School",
+    "preschool": "yes",
+    "website": "https://www.langleyforestschool.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1358513767,
+  "center": {
+    "lat": 49.1758834,
+    "lon": -123.1470305
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Hummingbird Child Care Centre",
+    "operator": "YMCA BC",
+    "operator:type": "charitable"
+  }
+},
+{
+  "type": "way",
+  "id": 1364375308,
+  "center": {
+    "lat": 49.2833193,
+    "lon": -123.1074305
+  },
+  "tags": {
+    "addr:housenumber": "151",
+    "addr:street": "West Cordova Street",
+    "amenity": "childcare",
+    "location": "roof",
+    "name": "Portside YMCA Child Care",
+    "operator": "Young Men's Christian Association of Greater Vancouver",
+    "operator:short": "YMCA of Greater Vancouver",
+    "operator:wikidata": "Q50039808",
+    "source": "https://dailyhive.com/vancouver/gastown-childcare-ymca-portside-waterview",
+    "website": "https://www.gv.ymca.ca/child-care"
+  }
+},
+{
+  "type": "way",
+  "id": 1364375309,
+  "center": {
+    "lat": 49.2837780,
+    "lon": -123.1074506
+  },
+  "tags": {
+    "addr:housenumber": "150",
+    "addr:street": "Water Street",
+    "amenity": "childcare",
+    "location": "roof",
+    "name": "Water View YMCA Child Care",
+    "operator": "Young Men's Christian Association of Greater Vancouver",
+    "operator:short": "YMCA of Greater Vancouver",
+    "operator:wikidata": "Q50039808",
+    "source": "https://dailyhive.com/vancouver/gastown-childcare-ymca-portside-waterview",
+    "website": "https://www.gv.ymca.ca/child-care"
+  }
+},
+{
+  "type": "way",
+  "id": 1372777845,
+  "center": {
+    "lat": 49.3203781,
+    "lon": -123.1108009
+  },
+  "tags": {
+    "amenity": "kindergarten",
+    "name": "Novaco Childcare Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1458169446,
+  "center": {
+    "lat": 49.2901505,
+    "lon": -123.1259676
+  },
+  "tags": {
+    "amenity": "childcare",
+    "building:levels": "4",
+    "building:min_level": "3",
+    "building:part": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1469227130,
+  "center": {
+    "lat": 49.3240921,
+    "lon": -123.1129917
+  },
+  "tags": {
+    "addr:city": "North Vancouver",
+    "addr:housenumber": "1396",
+    "addr:postcode": "V7P 1T4",
+    "addr:province": "BC",
+    "addr:street": "Marine Drive",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Kuddles North Vancouver",
+    "operator": "Kuddles Early Learning Centre",
+    "website": "https://www.kuddles.ca/"
+  }
+},
+{
+  "type": "way",
+  "id": 1478719705,
+  "center": {
+    "lat": 49.1256202,
+    "lon": -123.1036897
+  },
+  "tags": {
+    "addr:housenumber": "12151",
+    "addr:street": "Shell Road",
+    "amenity": "childcare",
+    "building": "yes",
+    "name": "Little Forest Childcare",
+    "phone": "+1-604-716-8383",
+    "website": "https://littlefore-hgdlv8.manus.space/"
+  }
+},
+{
+  "type": "way",
+  "id": 1492497446,
+  "center": {
+    "lat": 49.2643772,
+    "lon": -123.2362418
+  },
+  "tags": {
+    "amenity": "childcare",
+    "name": "CEFA Early Learning Vancouver - UBC",
+    "operator": "CEFA",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1534209652,
+  "center": {
+    "lat": 49.2984755,
+    "lon": -122.7472425
+  },
+  "tags": {
+    "addr:housenumber": "1401",
+    "addr:street": "Kingston Street",
+    "amenity": "kindergarten",
+    "name": "Westwood Montessori",
+    "preschool": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1536107215,
+  "center": {
+    "lat": 49.2965880,
+    "lon": -122.7396284
+  },
+  "tags": {
+    "addr:housenumber": "3537",
+    "addr:street": "McVicar Court",
+    "amenity": "kindergarten",
+    "name": "Westwood Montessori"
+  }
+},
+{
+  "type": "way",
+  "id": 1551219838,
+  "center": {
+    "lat": 49.2414733,
+    "lon": -122.9724752
+  },
+  "tags": {
+    "addr:housenumber": "4838",
+    "addr:street": "Rowan Avenue",
+    "amenity": "childcare"
+  }
+},
+{
+  "type": "relation",
+  "id": 13863736,
+  "center": {
+    "lat": 49.2807606,
+    "lon": -122.9247007
+  },
+  "tags": {
+    "amenity": "childcare",
+    "name": "Childcare Centre",
+    "short_name": "CCC",
+    "site": "school",
+    "start_date": "1977",
+    "type": "site",
+    "website": "https://www.sfu.ca/childcare.html"
+  }
+}
+
+  ]
+}
